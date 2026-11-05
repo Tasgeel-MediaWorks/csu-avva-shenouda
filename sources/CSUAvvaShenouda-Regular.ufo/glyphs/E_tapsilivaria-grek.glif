@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Etapsilivaria-grek" format="2">
+  <advance width="2080"/>
+  <unicode hex="1F2A"/>
+  <outline>
+    <component base="H" xOffset="601"/>
+    <component base="psilivariamod-grek" xOffset="-64" yOffset="-62"/>
+  </outline>
+</glyph>

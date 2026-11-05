@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="openshelfmod" format="2">
+  <advance width="814"/>
+  <unicode hex="02FE"/>
+  <outline>
+    <contour>
+      <point x="38" y="-441" type="line"/>
+      <point x="38" y="0" type="line"/>
+      <point x="170" y="0" type="line"/>
+      <point x="170" y="-316" type="line"/>
+      <point x="776" y="-316" type="line"/>
+      <point x="776" y="-441" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upsilondasiaperispomeni-grek" format="2">
+  <advance width="1014"/>
+  <unicode hex="1F57"/>
+  <outline>
+    <component base="upsilon-grek"/>
+    <component base="dasiaperispomenimod-grek" xOffset="170"/>
+  </outline>
+</glyph>

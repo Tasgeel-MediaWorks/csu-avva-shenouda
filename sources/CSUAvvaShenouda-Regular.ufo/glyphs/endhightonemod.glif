@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="endhightonemod" format="2">
+  <advance width="682"/>
+  <unicode hex="02FA"/>
+  <outline>
+    <contour>
+      <point x="502" y="1019" type="line"/>
+      <point x="392" y="1019" type="line"/>
+      <point x="392" y="1231" type="line"/>
+      <point x="180" y="1231" type="line"/>
+      <point x="180" y="1341" type="line"/>
+      <point x="502" y="1341" type="line"/>
+    </contour>
+  </outline>
+</glyph>

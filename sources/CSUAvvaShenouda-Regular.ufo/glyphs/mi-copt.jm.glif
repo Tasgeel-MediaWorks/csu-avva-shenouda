@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="mi-copt.jm" format="2">
+  <advance width="1178"/>
+  <anchor x="45" y="0" name="Anchor_1_ligComponent_0"/>
+  <anchor x="664" y="0" name="Anchor_2_ligComponent_0"/>
+  <anchor x="664" y="0" name="bottom_ligComponent_0"/>
+  <anchor x="45" y="0" name="Cop-top_lft_ligComponent_0"/>
+  <anchor x="589" y="0" name="Cop-top_ctr_ligComponent_0"/>
+  <anchor x="589" y="0" name="Cop-bot_ctr_ligComponent_0"/>
+  <anchor x="0" y="0" name="Cop-top_rt_ligComponent_0"/>
+  <anchor x="96" y="1500" name="top_ligComponent_0"/>
+  <outline>
+    <component base="mi-copt"/>
+    <component base="macroncomb" xOffset="45"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.6,0.996078431372549,1,1</string>
+    </dict>
+  </lib>
+</glyph>

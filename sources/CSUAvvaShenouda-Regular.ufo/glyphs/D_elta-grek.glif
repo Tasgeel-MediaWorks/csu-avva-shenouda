@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Delta-grek" format="2">
+  <advance width="1317"/>
+  <unicode hex="0394"/>
+  <outline>
+    <contour>
+      <point x="1240" y="0" type="line"/>
+      <point x="79" y="0" type="line"/>
+      <point x="78" y="80" type="line"/>
+      <point x="555" y="1352" type="line"/>
+      <point x="745" y="1352" type="line"/>
+      <point x="1240" y="80" type="line"/>
+    </contour>
+    <contour>
+      <point x="606" y="1196" type="line"/>
+      <point x="206" y="109" type="line"/>
+      <point x="1012" y="109" type="line"/>
+    </contour>
+  </outline>
+</glyph>

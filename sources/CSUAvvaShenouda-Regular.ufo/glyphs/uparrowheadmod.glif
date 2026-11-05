@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uparrowheadmod" format="2">
+  <advance width="1155"/>
+  <unicode hex="02C4"/>
+  <outline>
+    <contour>
+      <point x="1071" y="203" type="line"/>
+      <point x="968" y="203" type="line"/>
+      <point x="577" y="1012" type="line"/>
+      <point x="186" y="203" type="line"/>
+      <point x="83" y="203" type="line"/>
+      <point x="552" y="1156" type="line"/>
+      <point x="602" y="1156" type="line"/>
+    </contour>
+  </outline>
+</glyph>

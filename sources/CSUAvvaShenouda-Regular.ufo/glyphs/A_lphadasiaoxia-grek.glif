@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Alphadasiaoxia-grek" format="2">
+  <advance width="1620"/>
+  <unicode hex="1F0D"/>
+  <outline>
+    <component base="A" xOffset="141"/>
+    <component base="dasiaoxiamod-grek" xOffset="-64" yOffset="-50"/>
+  </outline>
+</glyph>

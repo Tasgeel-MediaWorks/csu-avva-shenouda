@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="omegaperispomeni-grek" format="2">
+  <advance width="1348"/>
+  <unicode hex="1FF6"/>
+  <outline>
+    <component base="omega-grek"/>
+    <component base="tildemod" xOffset="333"/>
+  </outline>
+</glyph>

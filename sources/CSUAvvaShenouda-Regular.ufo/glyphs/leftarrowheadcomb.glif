@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="leftarrowheadcomb" format="2">
+  <unicode hex="1DFE"/>
+  <anchor x="0" y="1060" name="top"/>
+  <anchor x="0" y="1600" name="top"/>
+  <outline>
+    <contour>
+      <point x="122" y="1395" type="line"/>
+      <point x="-25" y="1238" type="line"/>
+      <point x="122" y="1080" type="line"/>
+      <point x="122" y="1041" type="line"/>
+      <point x="95" y="1041" type="line"/>
+      <point x="-123" y="1163" type="line"/>
+      <point x="-123" y="1312" type="line"/>
+      <point x="95" y="1434" type="line"/>
+      <point x="122" y="1434" type="line"/>
+    </contour>
+  </outline>
+</glyph>

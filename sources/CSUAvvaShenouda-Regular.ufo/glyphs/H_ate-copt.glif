@@ -1,0 +1,50 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Hate-copt" format="2">
+  <advance width="1209"/>
+  <unicode hex="2C8E"/>
+  <anchor x="-10" y="0" name="Anchor_1"/>
+  <anchor x="711" y="0" name="Anchor_2"/>
+  <anchor x="711" y="0" name="bottom"/>
+  <anchor x="54" y="0" name="Cop-top_lft"/>
+  <anchor x="604" y="0" name="Cop-top_ctr"/>
+  <anchor x="604" y="0" name="Cop-bot_ctr"/>
+  <anchor x="0" y="0" name="Cop-top_rt"/>
+  <outline>
+    <contour>
+      <point x="440" y="1341" type="line"/>
+      <point x="440" y="1246" type="line"/>
+      <point x="372" y="1246" type="line"/>
+      <point x="372" y="711" type="line"/>
+      <point x="851" y="711" type="line"/>
+      <point x="851" y="1251" type="line"/>
+      <point x="765" y="1251" type="line"/>
+      <point x="765" y="1341" type="line"/>
+      <point x="1158" y="1341" type="line"/>
+      <point x="1158" y="1251" type="line"/>
+      <point x="1089" y="1251" type="line"/>
+      <point x="1089" y="104" type="line"/>
+      <point x="1158" y="104" type="line"/>
+      <point x="1158" y="0" type="line"/>
+      <point x="770" y="0" type="line"/>
+      <point x="770" y="104" type="line"/>
+      <point x="851" y="104" type="line"/>
+      <point x="851" y="608" type="line"/>
+      <point x="372" y="608" type="line"/>
+      <point x="372" y="104" type="line"/>
+      <point x="440" y="104" type="line"/>
+      <point x="440" y="0" type="line"/>
+      <point x="54" y="0" type="line"/>
+      <point x="54" y="104" type="line"/>
+      <point x="128" y="104" type="line"/>
+      <point x="128" y="1244" type="line"/>
+      <point x="54" y="1244" type="line"/>
+      <point x="54" y="1341" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.6,0.996078431372549,1,1</string>
+    </dict>
+  </lib>
+</glyph>

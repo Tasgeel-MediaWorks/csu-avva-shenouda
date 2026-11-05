@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="unaspiratedmod" format="2">
+  <advance width="682"/>
+  <unicode hex="02ED"/>
+  <outline>
+    <contour>
+      <point x="27" y="1247" type="line"/>
+      <point x="27" y="1356" type="line"/>
+      <point x="655" y="1356" type="line"/>
+      <point x="655" y="1247" type="line"/>
+    </contour>
+    <contour>
+      <point x="27" y="1035" type="line"/>
+      <point x="27" y="1144" type="line"/>
+      <point x="655" y="1144" type="line"/>
+      <point x="655" y="1035" type="line"/>
+    </contour>
+  </outline>
+</glyph>

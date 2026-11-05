@@ -1,0 +1,10 @@
+sources:
+  - CSUAvvaShenouda-Regular.ufo
+familyName: "CSU Avva Shenouda"
+buildVariable: false
+buildOTF: false
+buildWebfont: false
+autohintTTF: false
+outputDir: "../fonts"
+# Outlines are already TrueType (quadratic) from FontCreator, so keep them as they are
+extraFontmakeArgs: "--keep-overlaps --keep-direction"

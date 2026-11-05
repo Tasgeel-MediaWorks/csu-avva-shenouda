@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tonosmod-grek" format="2">
+  <advance width="682"/>
+  <unicode hex="0384"/>
+  <outline>
+    <contour>
+      <point x="215" y="1119" type="line"/>
+      <point x="215" y="1152" type="line"/>
+      <point x="284" y="1444" type="line"/>
+      <point x="471" y="1444" type="line"/>
+      <point x="471" y="1407" type="line"/>
+      <point x="270" y="1119" type="line"/>
+    </contour>
+  </outline>
+</glyph>

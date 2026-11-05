@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Upsilonvaria-grek" format="2">
+  <advance width="1801"/>
+  <unicode hex="1FEA"/>
+  <outline>
+    <component base="Y" xOffset="322"/>
+    <component base="variamod-grek" xOffset="-210" yOffset="-102"/>
+  </outline>
+</glyph>

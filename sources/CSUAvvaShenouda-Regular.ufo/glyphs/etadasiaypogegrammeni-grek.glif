@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="etadasiaypogegrammeni-grek" format="2">
+  <advance width="1071"/>
+  <unicode hex="1F91"/>
+  <outline>
+    <component base="eta-grek"/>
+    <component base="dasiamod-grek" xOffset="200"/>
+    <component base="greekypogegrammenicomb" xOffset="312"/>
+  </outline>
+</glyph>

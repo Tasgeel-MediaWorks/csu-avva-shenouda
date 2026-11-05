@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Alphavaria-grek" format="2">
+  <advance width="1479"/>
+  <unicode hex="1FBA"/>
+  <outline>
+    <component base="A"/>
+    <component base="variamod-grek" xOffset="-116" yOffset="-92"/>
+  </outline>
+</glyph>

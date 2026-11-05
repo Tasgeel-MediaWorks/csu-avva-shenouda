@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="stigma-grek" format="2">
+  <advance width="860"/>
+  <unicode hex="03DB"/>
+  <outline>
+    <contour>
+      <point x="568" y="856" type="line"/>
+      <point x="417" y="856"/>
+      <point x="258" y="622"/>
+      <point x="258" y="390" type="qcurve"/>
+      <point x="258" y="320"/>
+      <point x="310" y="231"/>
+      <point x="414" y="173"/>
+      <point x="568" y="135" type="qcurve"/>
+      <point x="679" y="108"/>
+      <point x="791" y="7"/>
+      <point x="791" y="-81" type="qcurve"/>
+      <point x="791" y="-178"/>
+      <point x="659" y="-309"/>
+      <point x="501" y="-361" type="qcurve"/>
+      <point x="501" y="-296" type="line"/>
+      <point x="582" y="-264"/>
+      <point x="653" y="-187"/>
+      <point x="653" y="-132" type="qcurve"/>
+      <point x="653" y="-75"/>
+      <point x="560" y="-17"/>
+      <point x="467" y="2" type="qcurve"/>
+      <point x="250" y="46"/>
+      <point x="75" y="208"/>
+      <point x="75" y="357" type="qcurve"/>
+      <point x="75" y="626"/>
+      <point x="341" y="940"/>
+      <point x="568" y="940" type="qcurve"/>
+      <point x="682" y="940" type="line"/>
+      <point x="738" y="1048" type="line"/>
+      <point x="795" y="1048" type="line"/>
+      <point x="777" y="856" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="doubleacutemod" format="2">
+  <advance width="682"/>
+  <unicode hex="02DD"/>
+  <outline>
+    <contour>
+      <point x="-8" y="1119" type="line"/>
+      <point x="-8" y="1152" type="line"/>
+      <point x="148" y="1424" type="line"/>
+      <point x="340" y="1424" type="line"/>
+      <point x="340" y="1387" type="line"/>
+      <point x="47" y="1119" type="line"/>
+    </contour>
+    <contour>
+      <point x="342" y="1119" type="line"/>
+      <point x="342" y="1152" type="line"/>
+      <point x="498" y="1424" type="line"/>
+      <point x="690" y="1424" type="line"/>
+      <point x="690" y="1387" type="line"/>
+      <point x="398" y="1119" type="line"/>
+    </contour>
+  </outline>
+</glyph>

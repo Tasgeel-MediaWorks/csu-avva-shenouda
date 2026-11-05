@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="crossmod" format="2">
+  <advance width="782"/>
+  <unicode hex="02DF"/>
+  <outline>
+    <contour>
+      <point x="735" y="1348" type="line"/>
+      <point x="464" y="1077" type="line"/>
+      <point x="735" y="805" type="line"/>
+      <point x="663" y="733" type="line"/>
+      <point x="391" y="1003" type="line"/>
+      <point x="119" y="732" type="line"/>
+      <point x="47" y="804" type="line"/>
+      <point x="319" y="1077" type="line"/>
+      <point x="47" y="1348" type="line"/>
+      <point x="120" y="1421" type="line"/>
+      <point x="391" y="1149" type="line"/>
+      <point x="663" y="1420" type="line"/>
+    </contour>
+  </outline>
+</glyph>

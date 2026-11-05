@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Etavaria-grek" format="2">
+  <advance width="1761"/>
+  <unicode hex="1FCA"/>
+  <outline>
+    <component base="H" xOffset="282"/>
+    <component base="variamod-grek" xOffset="-210" yOffset="-102"/>
+  </outline>
+</glyph>

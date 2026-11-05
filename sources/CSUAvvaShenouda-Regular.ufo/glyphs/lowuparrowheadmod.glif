@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lowuparrowheadmod" format="2">
+  <advance width="682"/>
+  <unicode hex="02F0"/>
+  <outline>
+    <contour>
+      <point x="499" y="-369" type="line"/>
+      <point x="341" y="-222" type="line"/>
+      <point x="184" y="-369" type="line"/>
+      <point x="145" y="-369" type="line"/>
+      <point x="145" y="-342" type="line"/>
+      <point x="267" y="-124" type="line"/>
+      <point x="416" y="-124" type="line"/>
+      <point x="538" y="-342" type="line"/>
+      <point x="538" y="-369" type="line"/>
+    </contour>
+  </outline>
+</glyph>

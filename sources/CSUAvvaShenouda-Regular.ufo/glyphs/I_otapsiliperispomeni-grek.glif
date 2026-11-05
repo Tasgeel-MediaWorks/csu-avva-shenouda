@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Iotapsiliperispomeni-grek" format="2">
+  <advance width="1283"/>
+  <unicode hex="1F3E"/>
+  <outline>
+    <component base="I" xOffset="601"/>
+    <component base="psiliperispomenimod-grek" xOffset="-16" yOffset="-35"/>
+  </outline>
+</glyph>

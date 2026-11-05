@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="acomb" format="2">
+  <unicode hex="0363"/>
+  <anchor x="0" y="560" name="top"/>
+  <anchor x="0" y="1600" name="top"/>
+  <outline>
+    <contour>
+      <point x="-7" y="1145" type="qcurve"/>
+      <point x="87" y="1145"/>
+      <point x="172" y="1067"/>
+      <point x="172" y="991" type="qcurve"/>
+      <point x="172" y="610" type="line"/>
+      <point x="243" y="595" type="line"/>
+      <point x="243" y="568" type="line"/>
+      <point x="88" y="568" type="line"/>
+      <point x="76" y="624" type="line"/>
+      <point x="8" y="556"/>
+      <point x="-98" y="556" type="qcurve"/>
+      <point x="-243" y="556"/>
+      <point x="-243" y="724" type="qcurve"/>
+      <point x="-243" y="784"/>
+      <point x="-194" y="858"/>
+      <point x="-106" y="893"/>
+      <point x="-12" y="895" type="qcurve"/>
+      <point x="73" y="897" type="line"/>
+      <point x="73" y="986" type="line"/>
+      <point x="73" y="1099"/>
+      <point x="-14" y="1099" type="qcurve"/>
+      <point x="-77" y="1099"/>
+      <point x="-124" y="1071" type="qcurve"/>
+      <point x="-144" y="1001" type="line"/>
+      <point x="-178" y="1001" type="line"/>
+      <point x="-178" y="1124" type="line"/>
+      <point x="-78" y="1145"/>
+    </contour>
+    <contour>
+      <point x="73" y="855" type="line"/>
+      <point x="-6" y="853" type="line"/>
+      <point x="-86" y="851"/>
+      <point x="-143" y="793"/>
+      <point x="-143" y="728" type="qcurve"/>
+      <point x="-143" y="622"/>
+      <point x="-57" y="622" type="qcurve"/>
+      <point x="2" y="622"/>
+      <point x="73" y="655" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

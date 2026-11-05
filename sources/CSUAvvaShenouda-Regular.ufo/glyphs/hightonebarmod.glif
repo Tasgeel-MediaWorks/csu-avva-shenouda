@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hightonebarmod" format="2">
+  <advance width="784"/>
+  <unicode hex="02E6"/>
+  <outline>
+    <contour>
+      <point x="489" y="0" type="line"/>
+      <point x="489" y="972" type="line"/>
+      <point x="150" y="972" type="line"/>
+      <point x="150" y="1117" type="line"/>
+      <point x="489" y="1117" type="line"/>
+      <point x="489" y="1451" type="line"/>
+      <point x="634" y="1451" type="line"/>
+      <point x="634" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

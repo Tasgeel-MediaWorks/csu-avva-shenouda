@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="centredrighthalfringmod" format="2">
+  <advance width="682"/>
+  <unicode hex="02D2"/>
+  <outline>
+    <contour>
+      <point x="364" y="292" type="qcurve"/>
+      <point x="364" y="343"/>
+      <point x="292" y="415"/>
+      <point x="241" y="415" type="qcurve"/>
+      <point x="241" y="495" type="line"/>
+      <point x="325" y="495"/>
+      <point x="444" y="376"/>
+      <point x="444" y="292" type="qcurve"/>
+      <point x="444" y="208"/>
+      <point x="325" y="89"/>
+      <point x="241" y="89" type="qcurve"/>
+      <point x="241" y="169" type="line"/>
+      <point x="289" y="169"/>
+      <point x="364" y="239"/>
+    </contour>
+  </outline>
+</glyph>

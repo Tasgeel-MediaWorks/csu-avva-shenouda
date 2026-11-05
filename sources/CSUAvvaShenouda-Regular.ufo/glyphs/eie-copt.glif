@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="eie-copt" format="2">
+  <advance width="770"/>
+  <unicode hex="2C89"/>
+  <anchor x="-10" y="0" name="Anchor_1"/>
+  <anchor x="447" y="0" name="Anchor_2"/>
+  <anchor x="447" y="0" name="bottom"/>
+  <anchor x="60" y="0" name="Cop-top_lft"/>
+  <anchor x="385" y="0" name="Cop-top_ctr"/>
+  <anchor x="385" y="0" name="Cop-bot_ctr"/>
+  <anchor x="0" y="0" name="Cop-top_rt"/>
+  <outline>
+    <contour>
+      <point x="736" y="749" type="qcurve"/>
+      <point x="656" y="669" type="line"/>
+      <point x="612" y="723"/>
+      <point x="577" y="761"/>
+      <point x="520" y="781"/>
+      <point x="472" y="781" type="qcurve"/>
+      <point x="400" y="781"/>
+      <point x="298" y="659"/>
+      <point x="298" y="521" type="qcurve"/>
+      <point x="639" y="521" type="line"/>
+      <point x="639" y="378" type="line"/>
+      <point x="298" y="378" type="line"/>
+      <point x="298" y="256"/>
+      <point x="391" y="111"/>
+      <point x="478" y="111" type="qcurve"/>
+      <point x="530" y="111"/>
+      <point x="599" y="148"/>
+      <point x="649" y="224" type="qcurve"/>
+      <point x="725" y="136" type="line"/>
+      <point x="670" y="70"/>
+      <point x="564" y="0"/>
+      <point x="478" y="0" type="qcurve"/>
+      <point x="378" y="0"/>
+      <point x="185" y="103"/>
+      <point x="60" y="308"/>
+      <point x="60" y="448" type="qcurve"/>
+      <point x="60" y="575"/>
+      <point x="172" y="786"/>
+      <point x="364" y="907"/>
+      <point x="477" y="907" type="qcurve"/>
+      <point x="543" y="907"/>
+      <point x="696" y="833"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.6,0.996078431372549,1,1</string>
+    </dict>
+  </lib>
+</glyph>

@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="equalinferior" format="2">
+  <advance width="693"/>
+  <unicode hex="208C"/>
+  <outline>
+    <contour>
+      <point x="61" y="250" type="line"/>
+      <point x="61" y="333" type="line"/>
+      <point x="641" y="333" type="line"/>
+      <point x="641" y="250" type="line"/>
+    </contour>
+    <contour>
+      <point x="61" y="250" type="line"/>
+      <point x="61" y="333" type="line"/>
+      <point x="641" y="333" type="line"/>
+      <point x="641" y="250" type="line"/>
+    </contour>
+    <contour>
+      <point x="61" y="250" type="line"/>
+      <point x="61" y="333" type="line"/>
+      <point x="641" y="333" type="line"/>
+      <point x="641" y="250" type="line"/>
+    </contour>
+    <contour>
+      <point x="61" y="490" type="line"/>
+      <point x="61" y="573" type="line"/>
+      <point x="641" y="573" type="line"/>
+      <point x="641" y="490" type="line"/>
+    </contour>
+    <contour>
+      <point x="61" y="490" type="line"/>
+      <point x="61" y="573" type="line"/>
+      <point x="641" y="573" type="line"/>
+      <point x="641" y="490" type="line"/>
+    </contour>
+    <contour>
+      <point x="61" y="490" type="line"/>
+      <point x="61" y="573" type="line"/>
+      <point x="641" y="573" type="line"/>
+      <point x="641" y="490" type="line"/>
+    </contour>
+  </outline>
+</glyph>

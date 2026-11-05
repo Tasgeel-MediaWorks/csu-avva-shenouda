@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upsilondialytikaoxia-grek" format="2">
+  <advance width="1014"/>
+  <unicode hex="1FE3"/>
+  <outline>
+    <component base="upsilon-grek"/>
+    <component base="dieresis" xOffset="156" yOffset="-30"/>
+    <component base="tonosmod-grek" xOffset="200" yOffset="226"/>
+  </outline>
+</glyph>

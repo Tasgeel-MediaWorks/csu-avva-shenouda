@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Alphapsili-grek" format="2">
+  <advance width="1479"/>
+  <unicode hex="1F08"/>
+  <outline>
+    <component base="A"/>
+    <component base="koronismod-grek" xOffset="-59" yOffset="-70"/>
+  </outline>
+</glyph>

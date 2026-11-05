@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotbelowcomb" format="2">
+  <unicode hex="0323"/>
+  <anchor x="18" y="-130" name="bottom"/>
+  <anchor x="18" y="-550" name="bottom"/>
+  <anchor x="0" y="0" name="Cop-bot_ctr"/>
+  <anchor x="0" y="0" name="Anchor_1"/>
+  <outline>
+    <contour>
+      <point x="91" y="-408" type="qcurve"/>
+      <point x="91" y="-445"/>
+      <point x="37" y="-499"/>
+      <point x="0" y="-499" type="qcurve"/>
+      <point x="-37" y="-499"/>
+      <point x="-91" y="-445"/>
+      <point x="-91" y="-408" type="qcurve"/>
+      <point x="-91" y="-371"/>
+      <point x="-37" y="-317"/>
+      <point x="0" y="-317" type="qcurve"/>
+      <point x="37" y="-317"/>
+      <point x="91" y="-371"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.6,0.996078431372549,1,1</string>
+    </dict>
+  </lib>
+</glyph>

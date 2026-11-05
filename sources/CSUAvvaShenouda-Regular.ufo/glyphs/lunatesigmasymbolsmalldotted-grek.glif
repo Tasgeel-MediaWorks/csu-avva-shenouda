@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lunatesigmasymbolsmalldotted-grek" format="2">
+  <advance width="909"/>
+  <unicode hex="037C"/>
+  <outline>
+    <component base="lunatesigmasymbol-grek" xOffset="-14"/>
+    <component base="dotaccentmod" xOffset="221" yOffset="-762"/>
+  </outline>
+</glyph>

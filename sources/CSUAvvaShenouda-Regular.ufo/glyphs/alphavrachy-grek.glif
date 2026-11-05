@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="alphavrachy-grek" format="2">
+  <advance width="1073"/>
+  <unicode hex="1FB0"/>
+  <outline>
+    <component base="alpha-grek"/>
+    <component base="brevemod" xOffset="200"/>
+  </outline>
+</glyph>

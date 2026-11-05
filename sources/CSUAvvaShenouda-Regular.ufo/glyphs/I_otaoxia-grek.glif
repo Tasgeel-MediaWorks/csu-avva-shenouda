@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Iotaoxia-grek" format="2">
+  <advance width="986"/>
+  <unicode hex="1FDB"/>
+  <outline>
+    <component base="I" xOffset="304"/>
+    <component base="tonosmod-grek" xOffset="-214" yOffset="-102"/>
+  </outline>
+</glyph>

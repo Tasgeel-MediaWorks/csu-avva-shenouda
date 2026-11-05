@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="extralowtonebarmod" format="2">
+  <advance width="784"/>
+  <unicode hex="02E9"/>
+  <outline>
+    <contour>
+      <point x="150" y="0" type="line"/>
+      <point x="150" y="145" type="line"/>
+      <point x="489" y="145" type="line"/>
+      <point x="489" y="1451" type="line"/>
+      <point x="634" y="1451" type="line"/>
+      <point x="634" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

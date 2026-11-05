@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="omegapsilivariaypogegrammeni-grek" format="2">
+  <advance width="1348"/>
+  <unicode hex="1FA2"/>
+  <outline>
+    <component base="omega-grek"/>
+    <component base="psilivariamod-grek" xOffset="320"/>
+    <component base="greekypogegrammenicomb" xOffset="756"/>
+  </outline>
+</glyph>

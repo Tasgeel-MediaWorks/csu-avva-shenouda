@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="doubleobliquehyphen" format="2">
+  <advance width="682"/>
+  <unicode hex="2E17"/>
+  <outline>
+    <contour>
+      <point x="600" y="725" type="line"/>
+      <point x="83" y="465" type="line"/>
+      <point x="83" y="596" type="line"/>
+      <point x="600" y="856" type="line"/>
+    </contour>
+    <contour>
+      <point x="600" y="423" type="line"/>
+      <point x="83" y="163" type="line"/>
+      <point x="83" y="294" type="line"/>
+      <point x="600" y="554" type="line"/>
+    </contour>
+  </outline>
+</glyph>

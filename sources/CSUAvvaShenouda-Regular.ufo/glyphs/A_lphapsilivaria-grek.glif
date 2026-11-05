@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Alphapsilivaria-grek" format="2">
+  <advance width="1620"/>
+  <unicode hex="1F0A"/>
+  <outline>
+    <component base="A" xOffset="141"/>
+    <component base="psilivariamod-grek" xOffset="-64" yOffset="-51"/>
+  </outline>
+</glyph>

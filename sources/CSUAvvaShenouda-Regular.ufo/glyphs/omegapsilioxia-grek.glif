@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="omegapsilioxia-grek" format="2">
+  <advance width="1348"/>
+  <unicode hex="1F64"/>
+  <outline>
+    <component base="omega-grek"/>
+    <component base="psilioxiamod-grek" xOffset="392"/>
+  </outline>
+</glyph>

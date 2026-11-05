@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="doublebrevebelowcomb" format="2">
+  <unicode hex="035C"/>
+  <anchor x="630" y="-40" name="Anchor_18"/>
+  <outline>
+    <contour>
+      <point x="620" y="-393" type="qcurve"/>
+      <point x="420" y="-393"/>
+      <point x="125" y="-324"/>
+      <point x="-42" y="-197"/>
+      <point x="-53" y="-113" type="qcurve"/>
+      <point x="21" y="-113" type="line"/>
+      <point x="64" y="-180"/>
+      <point x="372" y="-252"/>
+      <point x="620" y="-252" type="qcurve"/>
+      <point x="869" y="-252"/>
+      <point x="1177" y="-180"/>
+      <point x="1220" y="-113" type="qcurve"/>
+      <point x="1294" y="-113" type="line"/>
+      <point x="1283" y="-197"/>
+      <point x="1116" y="-324"/>
+      <point x="821" y="-393"/>
+    </contour>
+  </outline>
+</glyph>

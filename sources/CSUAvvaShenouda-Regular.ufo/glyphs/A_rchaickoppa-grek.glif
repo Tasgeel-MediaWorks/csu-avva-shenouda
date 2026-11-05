@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Archaickoppa-grek" format="2">
+  <advance width="1479"/>
+  <unicode hex="03D8"/>
+  <outline>
+    <contour>
+      <point x="84" y="672" type="qcurve"/>
+      <point x="84" y="1356"/>
+      <point x="739" y="1356" type="qcurve"/>
+      <point x="1063" y="1356"/>
+      <point x="1395" y="1009"/>
+      <point x="1395" y="672" type="qcurve"/>
+      <point x="1395" y="359"/>
+      <point x="1112" y="11"/>
+      <point x="836" y="-15" type="qcurve"/>
+      <point x="836" y="-356" type="line"/>
+      <point x="1008" y="-383" type="line"/>
+      <point x="1008" y="-436" type="line"/>
+      <point x="472" y="-436" type="line"/>
+      <point x="472" y="-383" type="line"/>
+      <point x="644" y="-356" type="line"/>
+      <point x="644" y="-16" type="line"/>
+      <point x="367" y="9"/>
+      <point x="84" y="359"/>
+    </contour>
+    <contour>
+      <point x="293" y="672" type="qcurve"/>
+      <point x="293" y="349"/>
+      <point x="509" y="59"/>
+      <point x="739" y="59" type="qcurve"/>
+      <point x="968" y="59"/>
+      <point x="1186" y="349"/>
+      <point x="1186" y="672" type="qcurve"/>
+      <point x="1186" y="993"/>
+      <point x="969" y="1276"/>
+      <point x="739" y="1276" type="qcurve"/>
+      <point x="508" y="1276"/>
+      <point x="293" y="993"/>
+    </contour>
+  </outline>
+</glyph>

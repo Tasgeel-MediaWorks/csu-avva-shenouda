@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bridgecomb" format="2">
+  <unicode hex="0346"/>
+  <anchor x="0" y="1220" name="top"/>
+  <anchor x="0" y="1700" name="top"/>
+  <outline>
+    <contour>
+      <point x="237" y="1231" type="line"/>
+      <point x="237" y="1476" type="line"/>
+      <point x="-237" y="1476" type="line"/>
+      <point x="-237" y="1231" type="line"/>
+      <point x="-369" y="1231" type="line"/>
+      <point x="-369" y="1601" type="line"/>
+      <point x="369" y="1601" type="line"/>
+      <point x="369" y="1231" type="line"/>
+    </contour>
+  </outline>
+</glyph>

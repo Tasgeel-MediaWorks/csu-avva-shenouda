@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="verticallinebelowcomb" format="2">
+  <unicode hex="0329"/>
+  <anchor x="0" y="-100" name="bottom"/>
+  <anchor x="0" y="-550" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="55" y="-443" type="line"/>
+      <point x="-55" y="-443" type="line"/>
+      <point x="-55" y="-121" type="line"/>
+      <point x="55" y="-121" type="line"/>
+    </contour>
+  </outline>
+</glyph>

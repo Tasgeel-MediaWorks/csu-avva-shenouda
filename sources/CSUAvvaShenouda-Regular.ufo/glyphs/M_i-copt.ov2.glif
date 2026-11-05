@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Mi-copt.ov2" format="2">
+  <advance width="1318"/>
+  <anchor x="779" y="0" name="Anchor_1_ligComponent_0"/>
+  <anchor x="775" y="0" name="Anchor_2_ligComponent_0"/>
+  <anchor x="775" y="0" name="bottom_ligComponent_0"/>
+  <anchor x="40" y="0" name="Cop-top_lft_ligComponent_0"/>
+  <anchor x="654" y="0" name="Cop-top_ctr_ligComponent_0"/>
+  <anchor x="654" y="0" name="Cop-bot_ctr_ligComponent_0"/>
+  <anchor x="0" y="0" name="Cop-top_rt_ligComponent_0"/>
+  <outline>
+    <contour>
+      <point x="55" y="161" type="qcurve"/>
+      <point x="169" y="247"/>
+      <point x="169" y="350" type="qcurve"/>
+      <point x="169" y="1216" type="line"/>
+      <point x="51" y="1216" type="line"/>
+      <point x="51" y="1341" type="line"/>
+      <point x="412" y="1341" type="line"/>
+      <point x="412" y="317" type="line"/>
+      <point x="412" y="225"/>
+      <point x="657" y="66"/>
+      <point x="892" y="225"/>
+      <point x="887" y="312" type="qcurve"/>
+      <point x="887" y="1222" type="line"/>
+      <point x="763" y="1222" type="line"/>
+      <point x="763" y="1341" type="line"/>
+      <point x="1135" y="1341" type="line"/>
+      <point x="1135" y="350" type="line"/>
+      <point x="1133" y="291"/>
+      <point x="1189" y="197"/>
+      <point x="1251" y="161" type="qcurve"/>
+      <point x="1212" y="132"/>
+      <point x="1160" y="132" type="qcurve"/>
+      <point x="1089" y="132"/>
+      <point x="1009" y="236" type="qcurve"/>
+      <point x="948" y="101"/>
+      <point x="654" y="-38"/>
+      <point x="344" y="101"/>
+      <point x="298" y="220" type="qcurve"/>
+      <point x="188" y="132"/>
+      <point x="125" y="132" type="qcurve"/>
+      <point x="84" y="132"/>
+    </contour>
+    <contour>
+      <point x="1321" y="1500" type="line"/>
+      <point x="1321" y="1423" type="line"/>
+      <point x="0" y="1423" type="line"/>
+      <point x="0" y="1500" type="line"/>
+    </contour>
+    <contour>
+      <point x="1321" y="1640" type="line"/>
+      <point x="1321" y="1563" type="line"/>
+      <point x="0" y="1563" type="line"/>
+      <point x="0" y="1640" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.6,0.996078431372549,1,1</string>
+    </dict>
+  </lib>
+</glyph>

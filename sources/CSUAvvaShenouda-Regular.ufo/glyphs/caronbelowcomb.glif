@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="caronbelowcomb" format="2">
+  <unicode hex="032C"/>
+  <anchor x="0" y="-130" name="bottom"/>
+  <anchor x="0" y="-550" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="-268" y="-137" type="line"/>
+      <point x="0" y="-320" type="line"/>
+      <point x="268" y="-137" type="line"/>
+      <point x="324" y="-137" type="line"/>
+      <point x="324" y="-170" type="line"/>
+      <point x="107" y="-443" type="line"/>
+      <point x="-106" y="-443" type="line"/>
+      <point x="-324" y="-170" type="line"/>
+      <point x="-324" y="-137" type="line"/>
+    </contour>
+  </outline>
+</glyph>

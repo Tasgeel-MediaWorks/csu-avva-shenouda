@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dottedgravecomb" format="2">
+  <unicode hex="1DC0"/>
+  <anchor x="0" y="1100" name="top"/>
+  <anchor x="0" y="1600" name="top"/>
+  <outline>
+    <contour>
+      <point x="25" y="1119" type="line"/>
+      <point x="-156" y="1437" type="line"/>
+      <point x="-156" y="1474" type="line"/>
+      <point x="31" y="1474" type="line"/>
+      <point x="80" y="1152" type="line"/>
+      <point x="80" y="1119" type="line"/>
+    </contour>
+    <contour>
+      <point x="321" y="1384" type="qcurve"/>
+      <point x="321" y="1346"/>
+      <point x="271" y="1293"/>
+      <point x="233" y="1293" type="qcurve"/>
+      <point x="196" y="1293"/>
+      <point x="143" y="1346"/>
+      <point x="143" y="1384" type="qcurve"/>
+      <point x="143" y="1422"/>
+      <point x="196" y="1474"/>
+      <point x="233" y="1474" type="qcurve"/>
+      <point x="271" y="1474"/>
+      <point x="321" y="1422"/>
+    </contour>
+    <contour>
+      <point x="-150" y="1210" type="qcurve"/>
+      <point x="-150" y="1172"/>
+      <point x="-201" y="1119"/>
+      <point x="-238" y="1119" type="qcurve"/>
+      <point x="-276" y="1119"/>
+      <point x="-329" y="1172"/>
+      <point x="-329" y="1210" type="qcurve"/>
+      <point x="-329" y="1248"/>
+      <point x="-276" y="1300"/>
+      <point x="-238" y="1300" type="qcurve"/>
+      <point x="-201" y="1300"/>
+      <point x="-150" y="1248"/>
+    </contour>
+  </outline>
+</glyph>

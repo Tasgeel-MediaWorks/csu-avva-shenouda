@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Upsilonacutehooksymbol-grek" format="2">
+  <advance width="1823"/>
+  <unicode hex="03D3"/>
+  <outline>
+    <component base="Upsilonhooksymbol-grek" xOffset="304"/>
+    <component base="tonosmod-grek" xOffset="-214" yOffset="-102"/>
+  </outline>
+</glyph>

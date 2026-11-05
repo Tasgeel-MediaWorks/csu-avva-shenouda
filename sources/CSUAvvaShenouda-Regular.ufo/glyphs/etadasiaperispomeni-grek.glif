@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="etadasiaperispomeni-grek" format="2">
+  <advance width="1071"/>
+  <unicode hex="1F27"/>
+  <outline>
+    <component base="eta-grek"/>
+    <component base="dasiaperispomenimod-grek" xOffset="200"/>
+  </outline>
+</glyph>

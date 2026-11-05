@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="mi-copt.ov" format="2">
+  <advance width="1178"/>
+  <anchor x="779" y="0" name="Anchor_1_ligComponent_0"/>
+  <anchor x="664" y="0" name="Anchor_2_ligComponent_0"/>
+  <anchor x="664" y="0" name="bottom_ligComponent_0"/>
+  <anchor x="45" y="0" name="Cop-top_lft_ligComponent_0"/>
+  <anchor x="589" y="0" name="Cop-top_ctr_ligComponent_0"/>
+  <anchor x="589" y="0" name="Cop-bot_ctr_ligComponent_0"/>
+  <anchor x="0" y="0" name="Cop-top_rt_ligComponent_0"/>
+  <outline>
+    <contour>
+      <point x="330" y="146" type="qcurve"/>
+      <point x="206" y="37"/>
+      <point x="49" y="0" type="qcurve"/>
+      <point x="25" y="66" type="line"/>
+      <point x="163" y="109"/>
+      <point x="270" y="192" type="qcurve"/>
+      <point x="176" y="424"/>
+      <point x="211" y="805"/>
+      <point x="338" y="939"/>
+      <point x="445" y="806"/>
+      <point x="495" y="424"/>
+      <point x="405" y="207" type="qcurve"/>
+      <point x="512" y="115"/>
+      <point x="605" y="116" type="qcurve"/>
+      <point x="703" y="116"/>
+      <point x="801" y="207" type="qcurve"/>
+      <point x="711" y="424"/>
+      <point x="756" y="805"/>
+      <point x="866" y="942"/>
+      <point x="986" y="805"/>
+      <point x="1035" y="425"/>
+      <point x="927" y="196" type="qcurve"/>
+      <point x="1030" y="98"/>
+      <point x="1152" y="62" type="qcurve"/>
+      <point x="1123" y="0" type="line"/>
+      <point x="978" y="37"/>
+      <point x="875" y="144" type="qcurve"/>
+      <point x="767" y="25"/>
+      <point x="612" y="25" type="qcurve"/>
+      <point x="445" y="25"/>
+    </contour>
+    <contour>
+      <point x="1179" y="1500" type="line"/>
+      <point x="1179" y="1423" type="line"/>
+      <point x="0" y="1423" type="line"/>
+      <point x="0" y="1500" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.6,0.996078431372549,1,1</string>
+    </dict>
+  </lib>
+</glyph>

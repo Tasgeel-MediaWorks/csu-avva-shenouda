@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iotapsilioxia-grek" format="2">
+  <advance width="551"/>
+  <unicode hex="1F34"/>
+  <outline>
+    <component base="iota-grek"/>
+    <component base="psilioxiamod-grek" xOffset="-64"/>
+  </outline>
+</glyph>

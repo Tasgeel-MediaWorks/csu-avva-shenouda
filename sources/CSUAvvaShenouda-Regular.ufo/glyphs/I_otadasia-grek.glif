@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Iotadasia-grek" format="2">
+  <advance width="963"/>
+  <unicode hex="1F39"/>
+  <outline>
+    <component base="I" xOffset="281"/>
+    <component base="dasiamod-grek" xOffset="-228" yOffset="-82"/>
+  </outline>
+</glyph>

@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotaccentmod" format="2">
+  <advance width="682"/>
+  <unicode hex="02D9"/>
+  <outline>
+    <contour>
+      <point x="452" y="1247" type="qcurve"/>
+      <point x="452" y="1203"/>
+      <point x="388" y="1139"/>
+      <point x="343" y="1139" type="qcurve"/>
+      <point x="299" y="1139"/>
+      <point x="235" y="1203"/>
+      <point x="235" y="1247" type="qcurve"/>
+      <point x="235" y="1292"/>
+      <point x="299" y="1356"/>
+      <point x="343" y="1356" type="qcurve"/>
+      <point x="388" y="1356"/>
+      <point x="452" y="1292"/>
+    </contour>
+  </outline>
+</glyph>

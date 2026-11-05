@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="iotadialytika-grek" format="2">
+  <advance width="551"/>
+  <unicode hex="03CA"/>
+  <outline>
+    <component base="iota-grek"/>
+    <component base="dieresis" xOffset="-78"/>
+  </outline>
+</glyph>

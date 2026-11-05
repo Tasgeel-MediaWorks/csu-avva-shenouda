@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="voicingmod" format="2">
+  <advance width="682"/>
+  <unicode hex="02EC"/>
+  <outline>
+    <contour>
+      <point x="73" y="-137" type="line"/>
+      <point x="341" y="-320" type="line"/>
+      <point x="609" y="-137" type="line"/>
+      <point x="665" y="-137" type="line"/>
+      <point x="665" y="-170" type="line"/>
+      <point x="448" y="-443" type="line"/>
+      <point x="235" y="-443" type="line"/>
+      <point x="17" y="-170" type="line"/>
+      <point x="17" y="-137" type="line"/>
+    </contour>
+  </outline>
+</glyph>

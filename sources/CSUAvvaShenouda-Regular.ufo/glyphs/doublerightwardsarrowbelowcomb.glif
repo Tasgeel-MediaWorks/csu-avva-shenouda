@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="doublerightwardsarrowbelowcomb" format="2">
+  <unicode hex="0362"/>
+  <anchor x="350" y="-40" name="Anchor_18"/>
+  <outline>
+    <contour>
+      <point x="834" y="-409" type="line"/>
+      <point x="802" y="-390" type="line"/>
+      <point x="841" y="-282" type="line"/>
+      <point x="-173" y="-282" type="line"/>
+      <point x="-173" y="-182" type="line"/>
+      <point x="841" y="-182" type="line"/>
+      <point x="802" y="-75" type="line"/>
+      <point x="834" y="-56" type="line"/>
+      <point x="977" y="-213" type="line"/>
+      <point x="977" y="-252" type="line"/>
+    </contour>
+  </outline>
+</glyph>

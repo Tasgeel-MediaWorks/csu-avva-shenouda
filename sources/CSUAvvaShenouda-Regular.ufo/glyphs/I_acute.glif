@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Iacute" format="2">
+  <advance width="682"/>
+  <unicode hex="00CD"/>
+  <anchor x="420" y="1840" name="top"/>
+  <anchor x="700" y="1500" name="topright"/>
+  <anchor x="350" y="-130" name="bottom"/>
+  <anchor x="682" y="1840" name="Anchor_17"/>
+  <anchor x="682" y="-380" name="Anchor_18"/>
+  <anchor x="682" y="1840" name="Anchor_19"/>
+  <anchor x="0" y="1840" name="Anchor_20"/>
+  <anchor x="360" y="0" name="ogonek"/>
+  <outline>
+    <component base="I"/>
+    <component base="acute" xOffset="53" yOffset="334"/>
+  </outline>
+</glyph>

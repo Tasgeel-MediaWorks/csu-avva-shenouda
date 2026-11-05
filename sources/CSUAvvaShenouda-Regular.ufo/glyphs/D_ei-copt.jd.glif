@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Dei-copt.jd" format="2">
+  <advance width="1366"/>
+  <anchor x="60" y="0" name="Anchor_1_ligComponent_0"/>
+  <anchor x="867" y="360" name="Anchor_2_ligComponent_0"/>
+  <anchor x="867" y="-184" name="bottom_ligComponent_0"/>
+  <anchor x="60" y="0" name="Cop-top_lft_ligComponent_0"/>
+  <anchor x="702" y="186" name="Cop-top_ctr_ligComponent_0"/>
+  <anchor x="702" y="-96" name="Cop-bot_ctr_ligComponent_0"/>
+  <anchor x="0" y="0" name="Cop-top_rt_ligComponent_0"/>
+  <anchor x="77" y="1600" name="top_ligComponent_0"/>
+  <outline>
+    <component base="Dei-copt"/>
+    <component base="dotaccentcomb" xOffset="60"/>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.6,0.996078431372549,1,1</string>
+    </dict>
+  </lib>
+</glyph>

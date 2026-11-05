@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rhopsili-grek" format="2">
+  <advance width="1022"/>
+  <unicode hex="1FE4"/>
+  <outline>
+    <component base="rho-grek"/>
+    <component base="koronismod-grek" xOffset="180"/>
+  </outline>
+</glyph>

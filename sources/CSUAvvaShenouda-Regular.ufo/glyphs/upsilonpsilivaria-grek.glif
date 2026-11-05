@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upsilonpsilivaria-grek" format="2">
+  <advance width="1014"/>
+  <unicode hex="1F52"/>
+  <outline>
+    <component base="upsilon-grek"/>
+    <component base="psilivariamod-grek" xOffset="155"/>
+  </outline>
+</glyph>

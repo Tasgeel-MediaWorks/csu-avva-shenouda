@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lowernumeralsignmod-grek" format="2">
+  <advance width="682"/>
+  <unicode hex="0375"/>
+  <outline>
+    <contour>
+      <point x="467" y="-118" type="line"/>
+      <point x="467" y="-151" type="line"/>
+      <point x="398" y="-443" type="line"/>
+      <point x="211" y="-443" type="line"/>
+      <point x="211" y="-406" type="line"/>
+      <point x="412" y="-118" type="line"/>
+    </contour>
+  </outline>
+</glyph>

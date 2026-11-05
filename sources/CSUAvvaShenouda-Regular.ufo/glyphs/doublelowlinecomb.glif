@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="doublelowlinecomb" format="2">
+  <unicode hex="0333"/>
+  <anchor x="83" y="-130" name="bottom"/>
+  <anchor x="83" y="-550" name="bottom"/>
+  <anchor x="0" y="0" name="Cop-bot_ctr"/>
+  <anchor x="0" y="0" name="Anchor_1"/>
+  <anchor x="0" y="0" name="Anchor_1"/>
+  <outline>
+    <contour>
+      <point x="520" y="-368" type="line"/>
+      <point x="520" y="-445" type="line"/>
+      <point x="-521" y="-445" type="line"/>
+      <point x="-521" y="-368" type="line"/>
+    </contour>
+    <contour>
+      <point x="520" y="-508" type="line"/>
+      <point x="520" y="-585" type="line"/>
+      <point x="-521" y="-585" type="line"/>
+      <point x="-521" y="-508" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.6,0.996078431372549,1,1</string>
+    </dict>
+  </lib>
+</glyph>

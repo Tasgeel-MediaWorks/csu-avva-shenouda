@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Omicronpsilioxia-grek" format="2">
+  <advance width="1840"/>
+  <unicode hex="1F4C"/>
+  <outline>
+    <component base="O" xOffset="361"/>
+    <component base="psilioxiamod-grek" xOffset="-64" yOffset="-62"/>
+  </outline>
+</glyph>

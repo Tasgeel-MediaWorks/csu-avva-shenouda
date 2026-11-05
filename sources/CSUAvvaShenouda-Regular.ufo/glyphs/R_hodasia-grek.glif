@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Rhodasia-grek" format="2">
+  <advance width="1420"/>
+  <unicode hex="1FEC"/>
+  <outline>
+    <component base="P" xOffset="281"/>
+    <component base="dasiamod-grek" xOffset="-228" yOffset="-81"/>
+  </outline>
+</glyph>

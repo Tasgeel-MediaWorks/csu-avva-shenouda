@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rightarrowheaddownarrowheadbelowcomb" format="2">
+  <unicode hex="1DFF"/>
+  <anchor x="0" y="-60" name="bottom"/>
+  <anchor x="0" y="-550" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="217" y="-369" type="line"/>
+      <point x="68" y="-369" type="line"/>
+      <point x="-54" y="-151" type="line"/>
+      <point x="-54" y="-124" type="line"/>
+      <point x="-15" y="-124" type="line"/>
+      <point x="142" y="-271" type="line"/>
+      <point x="300" y="-124" type="line"/>
+      <point x="339" y="-124" type="line"/>
+      <point x="339" y="-151" type="line"/>
+    </contour>
+    <contour>
+      <point x="-339" y="-50" type="line"/>
+      <point x="-312" y="-50" type="line"/>
+      <point x="-94" y="-172" type="line"/>
+      <point x="-94" y="-321" type="line"/>
+      <point x="-312" y="-443" type="line"/>
+      <point x="-339" y="-443" type="line"/>
+      <point x="-339" y="-404" type="line"/>
+      <point x="-192" y="-246" type="line"/>
+      <point x="-339" y="-89" type="line"/>
+    </contour>
+  </outline>
+</glyph>

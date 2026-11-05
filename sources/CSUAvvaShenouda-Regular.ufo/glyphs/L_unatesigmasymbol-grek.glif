@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lunatesigmasymbol-grek" format="2">
+  <advance width="1366"/>
+  <unicode hex="03F9"/>
+  <outline>
+    <contour>
+      <point x="293" y="668" type="qcurve"/>
+      <point x="293" y="368"/>
+      <point x="539" y="57"/>
+      <point x="776" y="57" type="qcurve"/>
+      <point x="890" y="57"/>
+      <point x="1092" y="112"/>
+      <point x="1151" y="158" type="qcurve"/>
+      <point x="1188" y="358" type="line"/>
+      <point x="1253" y="358" type="line"/>
+      <point x="1247" y="43" type="line"/>
+      <point x="1027" y="-20"/>
+      <point x="774" y="-20" type="qcurve"/>
+      <point x="448" y="-20"/>
+      <point x="84" y="339"/>
+      <point x="84" y="668" type="qcurve"/>
+      <point x="84" y="997"/>
+      <point x="449" y="1356"/>
+      <point x="774" y="1356" type="qcurve"/>
+      <point x="1026" y="1356"/>
+      <point x="1247" y="1293" type="qcurve"/>
+      <point x="1253" y="978" type="line"/>
+      <point x="1188" y="978" type="line"/>
+      <point x="1151" y="1178" type="line"/>
+      <point x="1092" y="1224"/>
+      <point x="892" y="1279"/>
+      <point x="776" y="1279" type="qcurve"/>
+      <point x="538" y="1279"/>
+      <point x="293" y="966"/>
+    </contour>
+  </outline>
+</glyph>

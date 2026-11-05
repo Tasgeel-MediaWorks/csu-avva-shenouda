@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="upsilonmacron-grek" format="2">
+  <advance width="1014"/>
+  <unicode hex="1FE1"/>
+  <outline>
+    <component base="upsilon-grek"/>
+    <component base="macronmod" xOffset="152"/>
+  </outline>
+</glyph>

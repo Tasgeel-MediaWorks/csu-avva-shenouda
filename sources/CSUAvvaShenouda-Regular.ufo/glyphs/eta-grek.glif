@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="eta-grek" format="2">
+  <advance width="1071"/>
+  <unicode hex="03B7"/>
+  <outline>
+    <contour>
+      <point x="32" y="940" type="line"/>
+      <point x="320" y="940" type="line"/>
+      <point x="329" y="845" type="line"/>
+      <point x="535" y="965"/>
+      <point x="663" y="965" type="qcurve"/>
+      <point x="789" y="965"/>
+      <point x="922" y="823"/>
+      <point x="922" y="688" type="qcurve"/>
+      <point x="922" y="70" type="line"/>
+      <point x="922" y="-58"/>
+      <point x="947" y="-338"/>
+      <point x="964" y="-391" type="qcurve"/>
+      <point x="964" y="-436" type="line"/>
+      <point x="789" y="-436" type="line"/>
+      <point x="756" y="-256"/>
+      <point x="756" y="58" type="qcurve"/>
+      <point x="756" y="670" type="line"/>
+      <point x="756" y="758"/>
+      <point x="674" y="848"/>
+      <point x="581" y="848" type="qcurve"/>
+      <point x="485" y="848"/>
+      <point x="331" y="781" type="qcurve"/>
+      <point x="331" y="0" type="line"/>
+      <point x="165" y="0" type="line"/>
+      <point x="165" y="870" type="line"/>
+      <point x="32" y="895" type="line"/>
+    </contour>
+  </outline>
+</glyph>

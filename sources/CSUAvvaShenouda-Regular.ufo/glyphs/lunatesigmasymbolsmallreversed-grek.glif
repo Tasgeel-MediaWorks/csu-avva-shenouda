@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lunatesigmasymbolsmallreversed-grek" format="2">
+  <advance width="909"/>
+  <unicode hex="037B"/>
+  <outline>
+    <contour>
+      <point x="831" y="473" type="qcurve"/>
+      <point x="831" y="-20"/>
+      <point x="374" y="-20" type="qcurve"/>
+      <point x="282" y="-20"/>
+      <point x="110" y="22"/>
+      <point x="63" y="57" type="qcurve"/>
+      <point x="63" y="117" type="line"/>
+      <point x="105" y="104"/>
+      <point x="244" y="84"/>
+      <point x="317" y="84" type="qcurve"/>
+      <point x="488" y="84"/>
+      <point x="651" y="265"/>
+      <point x="651" y="473" type="qcurve"/>
+      <point x="651" y="681"/>
+      <point x="488" y="862"/>
+      <point x="317" y="862" type="qcurve"/>
+      <point x="249" y="862"/>
+      <point x="107" y="843"/>
+      <point x="63" y="829" type="qcurve"/>
+      <point x="63" y="889" type="line"/>
+      <point x="109" y="924"/>
+      <point x="282" y="966"/>
+      <point x="374" y="966" type="qcurve"/>
+      <point x="831" y="966"/>
+    </contour>
+  </outline>
+</glyph>

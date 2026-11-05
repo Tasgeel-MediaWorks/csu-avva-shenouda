@@ -1,0 +1,87 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Gangia-copt" format="2">
+  <advance width="1559"/>
+  <unicode hex="03EA"/>
+  <anchor x="-7" y="0" name="Anchor_1"/>
+  <anchor x="922" y="0" name="Anchor_2"/>
+  <anchor x="922" y="0" name="bottom"/>
+  <anchor x="41" y="0" name="Cop-top_lft"/>
+  <anchor x="779" y="0" name="Cop-top_ctr"/>
+  <anchor x="779" y="0" name="Cop-bot_ctr"/>
+  <anchor x="0" y="0" name="Cop-top_rt"/>
+  <outline>
+    <contour>
+      <point x="693" y="662" type="line"/>
+      <point x="354" y="102" type="line"/>
+      <point x="1023" y="102" type="line"/>
+    </contour>
+    <contour>
+      <point x="179" y="1193" type="qcurve"/>
+      <point x="273" y="1187"/>
+      <point x="349" y="1139"/>
+      <point x="349" y="1052" type="qcurve"/>
+      <point x="349" y="981"/>
+      <point x="289" y="901"/>
+      <point x="210" y="901" type="qcurve"/>
+      <point x="133" y="901"/>
+      <point x="41" y="972"/>
+      <point x="41" y="1039" type="qcurve"/>
+      <point x="41" y="1341"/>
+      <point x="313" y="1341" type="qcurve"/>
+      <point x="400" y="1341"/>
+      <point x="521" y="1318"/>
+      <point x="605" y="1259"/>
+      <point x="638" y="1204" type="qcurve"/>
+      <point x="799" y="935" type="line"/>
+      <point x="991" y="1228" type="line"/>
+      <point x="1081" y="1341"/>
+      <point x="1221" y="1341" type="qcurve"/>
+      <point x="1273" y="1341"/>
+      <point x="1372" y="1317"/>
+      <point x="1454" y="1262"/>
+      <point x="1503" y="1166"/>
+      <point x="1503" y="1094" type="qcurve"/>
+      <point x="1503" y="1001"/>
+      <point x="1414" y="906"/>
+      <point x="1329" y="906" type="qcurve"/>
+      <point x="1294" y="906"/>
+      <point x="1207" y="939"/>
+      <point x="1146" y="1003"/>
+      <point x="1145" y="1045" type="qcurve"/>
+      <point x="1145" y="1195"/>
+      <point x="1306" y="1234" type="qcurve"/>
+      <point x="1281" y="1267"/>
+      <point x="1193" y="1267" type="qcurve"/>
+      <point x="1144" y="1267"/>
+      <point x="1086" y="1224"/>
+      <point x="1049" y="1168" type="qcurve"/>
+      <point x="840" y="863" type="line"/>
+      <point x="1259" y="187" type="line"/>
+      <point x="1287" y="141"/>
+      <point x="1316" y="115"/>
+      <point x="1399" y="104"/>
+      <point x="1516" y="102" type="qcurve"/>
+      <point x="1516" y="69"/>
+      <point x="1516" y="26"/>
+      <point x="1515" y="0" type="qcurve"/>
+      <point x="67" y="0" type="line"/>
+      <point x="67" y="92" type="line"/>
+      <point x="129" y="92" type="line"/>
+      <point x="204" y="92"/>
+      <point x="254" y="107"/>
+      <point x="274" y="141" type="qcurve"/>
+      <point x="633" y="745" type="line"/>
+      <point x="433" y="1088" type="line"/>
+      <point x="388" y="1171"/>
+      <point x="317" y="1255"/>
+      <point x="274" y="1255" type="qcurve"/>
+      <point x="190" y="1255"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.6,0.996078431372549,1,1</string>
+    </dict>
+  </lib>
+</glyph>

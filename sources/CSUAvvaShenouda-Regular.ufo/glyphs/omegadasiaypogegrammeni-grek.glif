@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="omegadasiaypogegrammeni-grek" format="2">
+  <advance width="1348"/>
+  <unicode hex="1FA1"/>
+  <outline>
+    <component base="omega-grek"/>
+    <component base="dasiamod-grek" xOffset="335"/>
+    <component base="greekypogegrammenicomb" xOffset="756"/>
+  </outline>
+</glyph>

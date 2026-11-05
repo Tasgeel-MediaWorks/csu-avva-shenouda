@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Omicrondasiavaria-grek" format="2">
+  <advance width="2040"/>
+  <unicode hex="1F4B"/>
+  <outline>
+    <component base="O" xOffset="561"/>
+    <component base="dasiavariamod-grek" xOffset="-64" yOffset="-62"/>
+  </outline>
+</glyph>

@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Kapa-copt.ov" format="2">
+  <advance width="1207"/>
+  <anchor x="779" y="0" name="Anchor_1_ligComponent_0"/>
+  <anchor x="759" y="0" name="Anchor_2_ligComponent_0"/>
+  <anchor x="759" y="0" name="bottom_ligComponent_0"/>
+  <anchor x="35" y="0" name="Cop-top_lft_ligComponent_0"/>
+  <anchor x="604" y="0" name="Cop-top_ctr_ligComponent_0"/>
+  <anchor x="604" y="0" name="Cop-bot_ctr_ligComponent_0"/>
+  <anchor x="0" y="0" name="Cop-top_rt_ligComponent_0"/>
+  <outline>
+    <contour>
+      <point x="927" y="1252" type="qcurve"/>
+      <point x="899" y="1261"/>
+      <point x="881" y="1261" type="qcurve"/>
+      <point x="813" y="1261"/>
+      <point x="760" y="1192" type="qcurve"/>
+      <point x="716" y="1144"/>
+      <point x="644" y="989"/>
+      <point x="608" y="910" type="qcurve"/>
+      <point x="569" y="827"/>
+      <point x="531" y="788" type="qcurve"/>
+      <point x="597" y="778"/>
+      <point x="647" y="721" type="qcurve"/>
+      <point x="692" y="669"/>
+      <point x="745" y="571" type="qcurve"/>
+      <point x="967" y="165" type="line"/>
+      <point x="997" y="117"/>
+      <point x="1028" y="100" type="qcurve"/>
+      <point x="1044" y="92"/>
+      <point x="1101" y="86"/>
+      <point x="1140" y="85"/>
+      <point x="1185" y="78"/>
+      <point x="1196" y="69" type="qcurve"/>
+      <point x="1216" y="54"/>
+      <point x="1235" y="0" type="qcurve"/>
+      <point x="769" y="0" type="line"/>
+      <point x="514" y="559" type="line"/>
+      <point x="501" y="592"/>
+      <point x="467" y="621" type="qcurve"/>
+      <point x="437" y="645"/>
+      <point x="373" y="645" type="qcurve"/>
+      <point x="373" y="84" type="line"/>
+      <point x="487" y="84" type="line"/>
+      <point x="487" y="2" type="line"/>
+      <point x="35" y="2" type="line"/>
+      <point x="35" y="84" type="line"/>
+      <point x="152" y="84" type="line"/>
+      <point x="152" y="1254" type="line"/>
+      <point x="35" y="1254" type="line"/>
+      <point x="35" y="1341" type="line"/>
+      <point x="467" y="1341" type="line"/>
+      <point x="467" y="1254" type="line"/>
+      <point x="373" y="1254" type="line"/>
+      <point x="373" y="752" type="line"/>
+      <point x="421" y="762"/>
+      <point x="457" y="824" type="qcurve"/>
+      <point x="490" y="875"/>
+      <point x="562" y="1027" type="qcurve"/>
+      <point x="629" y="1168"/>
+      <point x="671" y="1224" type="qcurve"/>
+      <point x="760" y="1341"/>
+      <point x="895" y="1341" type="qcurve"/>
+      <point x="984" y="1340"/>
+      <point x="1033" y="1290" type="qcurve"/>
+      <point x="1055" y="1269"/>
+      <point x="1080" y="1229"/>
+      <point x="1091" y="1179"/>
+      <point x="1091" y="1144" type="qcurve"/>
+      <point x="1091" y="1062"/>
+      <point x="1013" y="973"/>
+      <point x="953" y="973" type="qcurve"/>
+      <point x="925" y="973"/>
+      <point x="834" y="1051"/>
+      <point x="834" y="1101" type="qcurve"/>
+      <point x="836" y="1156"/>
+      <point x="844" y="1194"/>
+      <point x="879" y="1227"/>
+    </contour>
+    <contour>
+      <point x="1213" y="1500" type="line"/>
+      <point x="1213" y="1423" type="line"/>
+      <point x="0" y="1423" type="line"/>
+      <point x="0" y="1500" type="line"/>
+    </contour>
+  </outline>
+  <lib>
+    <dict>
+      <key>public.markColor</key>
+      <string>0.6,0.996078431372549,1,1</string>
+    </dict>
+  </lib>
+</glyph>

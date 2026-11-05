@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="omicronpsilivaria-grek" format="2">
+  <advance width="1024"/>
+  <unicode hex="1F42"/>
+  <outline>
+    <component base="o"/>
+    <component base="psilivariamod-grek" xOffset="172"/>
+  </outline>
+</glyph>

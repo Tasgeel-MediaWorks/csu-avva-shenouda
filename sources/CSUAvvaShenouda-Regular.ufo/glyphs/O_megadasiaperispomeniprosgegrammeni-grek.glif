@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Omegadasiaperispomeniprosgegrammeni-grek" format="2">
+  <advance width="1903"/>
+  <unicode hex="1FAF"/>
+  <outline>
+    <contour>
+      <point x="1167" y="1276" type="qcurve"/>
+      <point x="941" y="1276"/>
+      <point x="721" y="1049"/>
+      <point x="721" y="801" type="qcurve"/>
+      <point x="721" y="602"/>
+      <point x="905" y="364"/>
+      <point x="1074" y="343" type="qcurve"/>
+      <point x="1101" y="0" type="line"/>
+      <point x="532" y="0" type="line"/>
+      <point x="513" y="330" type="line"/>
+      <point x="579" y="330" type="line"/>
+      <point x="636" y="186" type="line"/>
+      <point x="716" y="170"/>
+      <point x="920" y="170" type="qcurve"/>
+      <point x="992" y="170" type="line"/>
+      <point x="982" y="271" type="line"/>
+      <point x="767" y="304"/>
+      <point x="512" y="590"/>
+      <point x="512" y="801" type="qcurve"/>
+      <point x="512" y="1073"/>
+      <point x="844" y="1356"/>
+      <point x="1167" y="1356" type="qcurve"/>
+      <point x="1490" y="1356"/>
+      <point x="1822" y="1073"/>
+      <point x="1822" y="801" type="qcurve"/>
+      <point x="1822" y="590"/>
+      <point x="1566" y="304"/>
+      <point x="1352" y="271" type="qcurve"/>
+      <point x="1342" y="170" type="line"/>
+      <point x="1414" y="170" type="line"/>
+      <point x="1618" y="170"/>
+      <point x="1698" y="186" type="qcurve"/>
+      <point x="1755" y="330" type="line"/>
+      <point x="1821" y="330" type="line"/>
+      <point x="1802" y="0" type="line"/>
+      <point x="1233" y="0" type="line"/>
+      <point x="1260" y="343" type="line"/>
+      <point x="1430" y="364"/>
+      <point x="1613" y="602"/>
+      <point x="1613" y="801" type="qcurve"/>
+      <point x="1613" y="1050"/>
+      <point x="1393" y="1276"/>
+    </contour>
+    <contour>
+      <point x="213" y="1207" type="qcurve"/>
+      <point x="213" y="1266"/>
+      <point x="279" y="1342"/>
+      <point x="329" y="1342" type="qcurve"/>
+      <point x="372" y="1342"/>
+      <point x="427" y="1298"/>
+      <point x="427" y="1260" type="qcurve"/>
+      <point x="427" y="1226"/>
+      <point x="393" y="1193"/>
+      <point x="351" y="1172"/>
+      <point x="317" y="1150"/>
+      <point x="317" y="1127" type="qcurve"/>
+      <point x="317" y="1074"/>
+      <point x="437" y="1038" type="qcurve"/>
+      <point x="437" y="975" type="line"/>
+      <point x="314" y="1012"/>
+      <point x="213" y="1119"/>
+    </contour>
+    <contour>
+      <point x="454" y="1378" type="qcurve"/>
+      <point x="406" y="1378"/>
+      <point x="325" y="1421"/>
+      <point x="253" y="1474"/>
+      <point x="186" y="1517"/>
+      <point x="153" y="1517" type="qcurve"/>
+      <point x="121" y="1517"/>
+      <point x="82" y="1493"/>
+      <point x="60" y="1448"/>
+      <point x="53" y="1398" type="qcurve"/>
+      <point x="1" y="1398" type="line"/>
+      <point x="16" y="1640"/>
+      <point x="196" y="1640" type="qcurve"/>
+      <point x="244" y="1640"/>
+      <point x="325" y="1597"/>
+      <point x="398" y="1544"/>
+      <point x="465" y="1501"/>
+      <point x="497" y="1501" type="qcurve"/>
+      <point x="540" y="1501"/>
+      <point x="588" y="1551"/>
+      <point x="597" y="1619" type="qcurve"/>
+      <point x="649" y="1619" type="line"/>
+      <point x="634" y="1378"/>
+    </contour>
+    <contour>
+      <point x="1213" y="-443" type="qcurve"/>
+      <point x="1159" y="-443"/>
+      <point x="1103" y="-370"/>
+      <point x="1103" y="-303" type="qcurve"/>
+      <point x="1103" y="-110" type="line"/>
+      <point x="1219" y="-110" type="line"/>
+      <point x="1219" y="-300" type="line"/>
+      <point x="1219" y="-364"/>
+      <point x="1257" y="-364" type="qcurve"/>
+      <point x="1287" y="-364"/>
+      <point x="1329" y="-340" type="qcurve"/>
+      <point x="1357" y="-390" type="line"/>
+      <point x="1325" y="-413"/>
+      <point x="1262" y="-443"/>
+    </contour>
+  </outline>
+</glyph>

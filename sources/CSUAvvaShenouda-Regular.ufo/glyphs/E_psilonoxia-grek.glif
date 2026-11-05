@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Epsilonoxia-grek" format="2">
+  <advance width="1555"/>
+  <unicode hex="1FC9"/>
+  <outline>
+    <component base="E" xOffset="304"/>
+    <component base="tonosmod-grek" xOffset="-214" yOffset="-102"/>
+  </outline>
+</glyph>

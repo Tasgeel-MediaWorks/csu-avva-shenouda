@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="San-grek" format="2">
+  <advance width="1821"/>
+  <unicode hex="03FA"/>
+  <outline>
+    <contour>
+      <point x="871" y="570" type="line"/>
+      <point x="836" y="570" type="line"/>
+      <point x="336" y="1153" type="line"/>
+      <point x="336" y="80" type="line"/>
+      <point x="516" y="53" type="line"/>
+      <point x="516" y="0" type="line"/>
+      <point x="59" y="0" type="line"/>
+      <point x="59" y="53" type="line"/>
+      <point x="231" y="80" type="line"/>
+      <point x="231" y="1262" type="line"/>
+      <point x="59" y="1288" type="line"/>
+      <point x="59" y="1341" type="line"/>
+      <point x="427" y="1341" type="line"/>
+      <point x="915" y="783" type="line"/>
+      <point x="1371" y="1341" type="line"/>
+      <point x="1761" y="1341" type="line"/>
+      <point x="1761" y="1288" type="line"/>
+      <point x="1589" y="1262" type="line"/>
+      <point x="1589" y="80" type="line"/>
+      <point x="1761" y="53" type="line"/>
+      <point x="1761" y="0" type="line"/>
+      <point x="1217" y="0" type="line"/>
+      <point x="1217" y="53" type="line"/>
+      <point x="1397" y="80" type="line"/>
+      <point x="1397" y="1224" type="line"/>
+    </contour>
+  </outline>
+</glyph>
