@@ -12,7 +12,7 @@ fontbakery version: 1.1.0
 
 
 
-<details><summary>[27] CSUAvvaShenouda-Regular.ttf</summary>
+<details><summary>[28] CSUAvvaShenouda-Regular.ttf</summary>
 <div>
 <details>
     <summary>💥 <b>ERROR</b> Check METADATA.pb includes production subsets. <a href="https://fontbakery.readthedocs.io/en/stable/fontbakery/checks/googlefonts.html#googlefonts-metadata-includes-production-subsets">googlefonts/metadata/includes_production_subsets</a></summary>
@@ -585,6 +585,56 @@ uni02DE (U+02DE) and uni035E (U+035E)</p>
 </details>
 
 <details>
+    <summary>⚠️ <b>WARN</b> Check accent of Lcaron, dcaron, lcaron, tcaron <a href="https://fontbakery.readthedocs.io/en/stable/fontbakery/checks/universal.html#alt-caron">alt_caron</a></summary>
+    <div>
+
+
+> 
+> Lcaron, dcaron, lcaron, tcaron should NOT be composed with quoteright
+> or quotesingle or comma or caron(comb). It should be composed with a
+> distinctive glyph which doesn't look like an apostrophe.
+> 
+> Source:
+> https://ilovetypography.com/2009/01/24/on-diacritics/
+> http://diacritics.typo.cz/index.php?id=5
+> https://www.typotheque.com/articles/lcaron
+> 
+
+
+
+
+> Original proposal: https://github.com/fonttools/fontbakery/issues/3308
+
+
+
+
+
+
+
+* ⚠️ **WARN** <p>uni010F is decomposed and therefore could not be checked. Please check manually.</p>
+ [code: decomposed-outline]
+
+
+
+* ⚠️ **WARN** <p>uni013D is decomposed and therefore could not be checked. Please check manually.</p>
+ [code: decomposed-outline]
+
+
+
+* ⚠️ **WARN** <p>uni013E is decomposed and therefore could not be checked. Please check manually.</p>
+ [code: decomposed-outline]
+
+
+
+* ⚠️ **WARN** <p>uni0165 is decomposed and therefore could not be checked. Please check manually.</p>
+ [code: decomposed-outline]
+
+
+
+</div>
+</details>
+
+<details>
     <summary>⚠️ <b>WARN</b> Check if each glyph has the recommended amount of contours. <a href="https://fontbakery.readthedocs.io/en/stable/fontbakery/checks/universal.html#contour-count">contour_count</a></summary>
     <div>
 
@@ -615,7 +665,15 @@ uni02DE (U+02DE) and uni035E (U+035E)</p>
 
 * ⚠️ **WARN** <p>This check inspects the glyph outlines and detects the total number of contours in each of them. The expected values are infered from the typical ammounts of contours observed in a large collection of reference font families. The divergences listed below may simply indicate a significantly different design on some of your glyphs. On the other hand, some of these may flag actual bugs in the font such as glyphs mapped to an incorrect codepoint. Please consider reviewing the design and codepoint assignment of these to make sure they are correct.</p>
 <p>The following glyphs do not have the recommended number of contours:</p>
-<pre><code>- Glyph name: uni207C	Contours detected: 6	Expected: 2
+<pre><code>- Glyph name: uni0105	Contours detected: 3	Expected: 2
+
+- Glyph name: uni0119	Contours detected: 3	Expected: 2
+
+- Glyph name: uni0172	Contours detected: 2	Expected: 1
+
+- Glyph name: uni0173	Contours detected: 2	Expected: 1
+
+- Glyph name: uni207C	Contours detected: 6	Expected: 2
 
 - Glyph name: uni208C	Contours detected: 6	Expected: 2
 
@@ -691,7 +749,7 @@ uni02DE (U+02DE) and uni035E (U+035E)</p>
 * ⚠️ **WARN** <p>The most common width is 1155 among a set of 7 math glyphs.
 The following math glyphs have a different width, though:</p>
 <p>Width = 1124:
-uni00B1, uni00F7</p>
+uni00F7, uni00B1</p>
  [code: width-outliers]
 
 
@@ -836,41 +894,6 @@ uni00B1, uni00F7</p>
 </details>
 
 <details>
-    <summary>⚠️ <b>WARN</b> Validate size, and resolution of article images, and ensure article page has minimum length and includes visual assets. <a href="https://fontbakery.readthedocs.io/en/stable/fontbakery/checks/googlefonts.html#googlefonts-article-images">googlefonts/article/images</a></summary>
-    <div>
-
-
-> 
-> The purpose of this check is to ensure images (either raster or vector files)
-> are not excessively large in filesize and resolution.
-> 
-> These constraints are loosely based on infrastructure limitations under
-> default configurations.
-> 
-> It also ensures that the article page has a minimum length and includes
-> at least one visual asset.
-> 
-
-
-
-
-> Original proposal: https://github.com/fonttools/fontbakery/issues/4594
-
-
-
-
-
-
-
-* ⚠️ **WARN** <p>Article page lacks visual assets.</p>
- [code: missing-visual-asset]
-
-
-
-</div>
-</details>
-
-<details>
     <summary>⚠️ <b>WARN</b> METADATA.pb: Designers are listed correctly on the Google Fonts catalog? <a href="https://fontbakery.readthedocs.io/en/stable/fontbakery/checks/googlefonts.html#googlefonts-metadata-designer-profiles">googlefonts/metadata/designer_profiles</a></summary>
     <div>
 
@@ -962,6 +985,136 @@ be served. You can solve this by either manually adding additional
 subset declarations to METADATA.pb, or by editing the glyphset
 definitions.</p>
 <ul>
+<li>U+0100 LATIN CAPITAL LETTER A WITH MACRON: try adding latin-ext</li>
+<li>U+0101 LATIN SMALL LETTER A WITH MACRON: try adding latin-ext</li>
+<li>U+0102 LATIN CAPITAL LETTER A WITH BREVE: try adding one of: vietnamese, latin-ext</li>
+<li>U+0103 LATIN SMALL LETTER A WITH BREVE: try adding one of: vietnamese, latin-ext</li>
+<li>U+0104 LATIN CAPITAL LETTER A WITH OGONEK: try adding latin-ext</li>
+<li>U+0105 LATIN SMALL LETTER A WITH OGONEK: try adding latin-ext</li>
+<li>U+0106 LATIN CAPITAL LETTER C WITH ACUTE: try adding latin-ext</li>
+<li>U+0107 LATIN SMALL LETTER C WITH ACUTE: try adding latin-ext</li>
+<li>U+0108 LATIN CAPITAL LETTER C WITH CIRCUMFLEX: try adding latin-ext</li>
+<li>U+0109 LATIN SMALL LETTER C WITH CIRCUMFLEX: try adding latin-ext</li>
+<li>U+010A LATIN CAPITAL LETTER C WITH DOT ABOVE: try adding latin-ext</li>
+<li>U+010B LATIN SMALL LETTER C WITH DOT ABOVE: try adding latin-ext</li>
+<li>U+010C LATIN CAPITAL LETTER C WITH CARON: try adding latin-ext</li>
+<li>U+010D LATIN SMALL LETTER C WITH CARON: try adding latin-ext</li>
+<li>U+010E LATIN CAPITAL LETTER D WITH CARON: try adding latin-ext</li>
+<li>U+010F LATIN SMALL LETTER D WITH CARON: try adding latin-ext</li>
+<li>U+0110 LATIN CAPITAL LETTER D WITH STROKE: try adding one of: vietnamese, latin-ext</li>
+<li>U+0111 LATIN SMALL LETTER D WITH STROKE: try adding one of: vietnamese, latin-ext</li>
+<li>U+0112 LATIN CAPITAL LETTER E WITH MACRON: try adding latin-ext</li>
+<li>U+0113 LATIN SMALL LETTER E WITH MACRON: try adding latin-ext</li>
+<li>U+0114 LATIN CAPITAL LETTER E WITH BREVE: try adding latin-ext</li>
+<li>U+0115 LATIN SMALL LETTER E WITH BREVE: try adding latin-ext</li>
+<li>U+0116 LATIN CAPITAL LETTER E WITH DOT ABOVE: try adding latin-ext</li>
+<li>U+0117 LATIN SMALL LETTER E WITH DOT ABOVE: try adding latin-ext</li>
+<li>U+0118 LATIN CAPITAL LETTER E WITH OGONEK: try adding latin-ext</li>
+<li>U+0119 LATIN SMALL LETTER E WITH OGONEK: try adding latin-ext</li>
+<li>U+011A LATIN CAPITAL LETTER E WITH CARON: try adding latin-ext</li>
+<li>U+011B LATIN SMALL LETTER E WITH CARON: try adding latin-ext</li>
+<li>U+011C LATIN CAPITAL LETTER G WITH CIRCUMFLEX: try adding latin-ext</li>
+<li>U+011D LATIN SMALL LETTER G WITH CIRCUMFLEX: try adding latin-ext</li>
+<li>U+011E LATIN CAPITAL LETTER G WITH BREVE: try adding latin-ext</li>
+<li>U+011F LATIN SMALL LETTER G WITH BREVE: try adding latin-ext</li>
+<li>U+0120 LATIN CAPITAL LETTER G WITH DOT ABOVE: try adding latin-ext</li>
+<li>U+0121 LATIN SMALL LETTER G WITH DOT ABOVE: try adding latin-ext</li>
+<li>U+0122 LATIN CAPITAL LETTER G WITH CEDILLA: try adding latin-ext</li>
+<li>U+0123 LATIN SMALL LETTER G WITH CEDILLA: try adding latin-ext</li>
+<li>U+0124 LATIN CAPITAL LETTER H WITH CIRCUMFLEX: try adding latin-ext</li>
+<li>U+0125 LATIN SMALL LETTER H WITH CIRCUMFLEX: try adding latin-ext</li>
+<li>U+0126 LATIN CAPITAL LETTER H WITH STROKE: try adding latin-ext</li>
+<li>U+0127 LATIN SMALL LETTER H WITH STROKE: try adding latin-ext</li>
+<li>U+0128 LATIN CAPITAL LETTER I WITH TILDE: try adding one of: vietnamese, latin-ext</li>
+<li>U+0129 LATIN SMALL LETTER I WITH TILDE: try adding one of: vietnamese, latin-ext</li>
+<li>U+012A LATIN CAPITAL LETTER I WITH MACRON: try adding latin-ext</li>
+<li>U+012B LATIN SMALL LETTER I WITH MACRON: try adding latin-ext</li>
+<li>U+012C LATIN CAPITAL LETTER I WITH BREVE: try adding latin-ext</li>
+<li>U+012D LATIN SMALL LETTER I WITH BREVE: try adding latin-ext</li>
+<li>U+012E LATIN CAPITAL LETTER I WITH OGONEK: try adding latin-ext</li>
+<li>U+012F LATIN SMALL LETTER I WITH OGONEK: try adding latin-ext</li>
+<li>U+0130 LATIN CAPITAL LETTER I WITH DOT ABOVE: try adding latin-ext</li>
+<li>U+0132 LATIN CAPITAL LIGATURE IJ: try adding latin-ext</li>
+<li>U+0133 LATIN SMALL LIGATURE IJ: try adding latin-ext</li>
+<li>U+0134 LATIN CAPITAL LETTER J WITH CIRCUMFLEX: try adding latin-ext</li>
+<li>U+0135 LATIN SMALL LETTER J WITH CIRCUMFLEX: try adding latin-ext</li>
+<li>U+0136 LATIN CAPITAL LETTER K WITH CEDILLA: try adding latin-ext</li>
+<li>U+0137 LATIN SMALL LETTER K WITH CEDILLA: try adding latin-ext</li>
+<li>U+0138 LATIN SMALL LETTER KRA: try adding latin-ext</li>
+<li>U+0139 LATIN CAPITAL LETTER L WITH ACUTE: try adding latin-ext</li>
+<li>U+013A LATIN SMALL LETTER L WITH ACUTE: try adding latin-ext</li>
+<li>U+013B LATIN CAPITAL LETTER L WITH CEDILLA: try adding latin-ext</li>
+<li>U+013C LATIN SMALL LETTER L WITH CEDILLA: try adding latin-ext</li>
+<li>U+013D LATIN CAPITAL LETTER L WITH CARON: try adding latin-ext</li>
+<li>U+013E LATIN SMALL LETTER L WITH CARON: try adding latin-ext</li>
+<li>U+013F LATIN CAPITAL LETTER L WITH MIDDLE DOT: try adding latin-ext</li>
+<li>U+0140 LATIN SMALL LETTER L WITH MIDDLE DOT: try adding latin-ext</li>
+<li>U+0141 LATIN CAPITAL LETTER L WITH STROKE: try adding latin-ext</li>
+<li>U+0142 LATIN SMALL LETTER L WITH STROKE: try adding latin-ext</li>
+<li>U+0143 LATIN CAPITAL LETTER N WITH ACUTE: try adding latin-ext</li>
+<li>U+0144 LATIN SMALL LETTER N WITH ACUTE: try adding latin-ext</li>
+<li>U+0145 LATIN CAPITAL LETTER N WITH CEDILLA: try adding latin-ext</li>
+<li>U+0146 LATIN SMALL LETTER N WITH CEDILLA: try adding latin-ext</li>
+<li>U+0147 LATIN CAPITAL LETTER N WITH CARON: try adding latin-ext</li>
+<li>U+0148 LATIN SMALL LETTER N WITH CARON: try adding latin-ext</li>
+<li>U+0149 LATIN SMALL LETTER N PRECEDED BY APOSTROPHE: try adding latin-ext</li>
+<li>U+014A LATIN CAPITAL LETTER ENG: try adding latin-ext</li>
+<li>U+014B LATIN SMALL LETTER ENG: try adding latin-ext</li>
+<li>U+014C LATIN CAPITAL LETTER O WITH MACRON: try adding latin-ext</li>
+<li>U+014D LATIN SMALL LETTER O WITH MACRON: try adding latin-ext</li>
+<li>U+014E LATIN CAPITAL LETTER O WITH BREVE: try adding latin-ext</li>
+<li>U+014F LATIN SMALL LETTER O WITH BREVE: try adding latin-ext</li>
+<li>U+0150 LATIN CAPITAL LETTER O WITH DOUBLE ACUTE: try adding latin-ext</li>
+<li>U+0151 LATIN SMALL LETTER O WITH DOUBLE ACUTE: try adding latin-ext</li>
+<li>U+0154 LATIN CAPITAL LETTER R WITH ACUTE: try adding latin-ext</li>
+<li>U+0155 LATIN SMALL LETTER R WITH ACUTE: try adding latin-ext</li>
+<li>U+0156 LATIN CAPITAL LETTER R WITH CEDILLA: try adding latin-ext</li>
+<li>U+0157 LATIN SMALL LETTER R WITH CEDILLA: try adding latin-ext</li>
+<li>U+0158 LATIN CAPITAL LETTER R WITH CARON: try adding latin-ext</li>
+<li>U+0159 LATIN SMALL LETTER R WITH CARON: try adding latin-ext</li>
+<li>U+015A LATIN CAPITAL LETTER S WITH ACUTE: try adding latin-ext</li>
+<li>U+015B LATIN SMALL LETTER S WITH ACUTE: try adding latin-ext</li>
+<li>U+015C LATIN CAPITAL LETTER S WITH CIRCUMFLEX: try adding latin-ext</li>
+<li>U+015D LATIN SMALL LETTER S WITH CIRCUMFLEX: try adding latin-ext</li>
+<li>U+015E LATIN CAPITAL LETTER S WITH CEDILLA: try adding latin-ext</li>
+<li>U+015F LATIN SMALL LETTER S WITH CEDILLA: try adding latin-ext</li>
+<li>U+0160 LATIN CAPITAL LETTER S WITH CARON: try adding latin-ext</li>
+<li>U+0161 LATIN SMALL LETTER S WITH CARON: try adding latin-ext</li>
+<li>U+0162 LATIN CAPITAL LETTER T WITH CEDILLA: try adding latin-ext</li>
+<li>U+0163 LATIN SMALL LETTER T WITH CEDILLA: try adding latin-ext</li>
+<li>U+0164 LATIN CAPITAL LETTER T WITH CARON: try adding latin-ext</li>
+<li>U+0165 LATIN SMALL LETTER T WITH CARON: try adding latin-ext</li>
+<li>U+0166 LATIN CAPITAL LETTER T WITH STROKE: try adding latin-ext</li>
+<li>U+0167 LATIN SMALL LETTER T WITH STROKE: try adding latin-ext</li>
+<li>U+0168 LATIN CAPITAL LETTER U WITH TILDE: try adding one of: vietnamese, latin-ext</li>
+<li>U+0169 LATIN SMALL LETTER U WITH TILDE: try adding one of: vietnamese, latin-ext</li>
+<li>U+016A LATIN CAPITAL LETTER U WITH MACRON: try adding latin-ext</li>
+<li>U+016B LATIN SMALL LETTER U WITH MACRON: try adding latin-ext</li>
+<li>U+016C LATIN CAPITAL LETTER U WITH BREVE: try adding latin-ext</li>
+<li>U+016D LATIN SMALL LETTER U WITH BREVE: try adding latin-ext</li>
+<li>U+016E LATIN CAPITAL LETTER U WITH RING ABOVE: try adding latin-ext</li>
+<li>U+016F LATIN SMALL LETTER U WITH RING ABOVE: try adding latin-ext</li>
+<li>U+0170 LATIN CAPITAL LETTER U WITH DOUBLE ACUTE: try adding latin-ext</li>
+<li>U+0171 LATIN SMALL LETTER U WITH DOUBLE ACUTE: try adding latin-ext</li>
+<li>U+0172 LATIN CAPITAL LETTER U WITH OGONEK: try adding latin-ext</li>
+<li>U+0173 LATIN SMALL LETTER U WITH OGONEK: try adding latin-ext</li>
+<li>U+0174 LATIN CAPITAL LETTER W WITH CIRCUMFLEX: try adding latin-ext</li>
+<li>U+0175 LATIN SMALL LETTER W WITH CIRCUMFLEX: try adding latin-ext</li>
+<li>U+0176 LATIN CAPITAL LETTER Y WITH CIRCUMFLEX: try adding latin-ext</li>
+<li>U+0177 LATIN SMALL LETTER Y WITH CIRCUMFLEX: try adding latin-ext</li>
+<li>U+0178 LATIN CAPITAL LETTER Y WITH DIAERESIS: try adding latin-ext</li>
+<li>U+0179 LATIN CAPITAL LETTER Z WITH ACUTE: try adding latin-ext</li>
+<li>U+017A LATIN SMALL LETTER Z WITH ACUTE: try adding latin-ext</li>
+<li>U+017B LATIN CAPITAL LETTER Z WITH DOT ABOVE: try adding latin-ext</li>
+<li>U+017C LATIN SMALL LETTER Z WITH DOT ABOVE: try adding latin-ext</li>
+<li>U+017D LATIN CAPITAL LETTER Z WITH CARON: try adding latin-ext</li>
+<li>U+017E LATIN SMALL LETTER Z WITH CARON: try adding latin-ext</li>
+<li>U+017F LATIN SMALL LETTER LONG S: try adding latin-ext</li>
+<li>U+0218 LATIN CAPITAL LETTER S WITH COMMA BELOW: try adding latin-ext</li>
+<li>U+0219 LATIN SMALL LETTER S WITH COMMA BELOW: try adding latin-ext</li>
+<li>U+021A LATIN CAPITAL LETTER T WITH COMMA BELOW: try adding latin-ext</li>
+<li>U+021B LATIN SMALL LETTER T WITH COMMA BELOW: try adding latin-ext</li>
+<li>U+0237 LATIN SMALL LETTER DOTLESS J: try adding latin-ext</li>
 <li>U+02B0 MODIFIER LETTER SMALL H: try adding latin-ext</li>
 <li>U+02B1 MODIFIER LETTER SMALL H WITH HOOK: try adding latin-ext</li>
 <li>U+02B2 MODIFIER LETTER SMALL J: try adding latin-ext</li>
@@ -982,7 +1135,7 @@ definitions.</p>
 <li>U+02C3 MODIFIER LETTER RIGHT ARROWHEAD: try adding latin-ext</li>
 <li>U+02C4 MODIFIER LETTER UP ARROWHEAD: try adding latin-ext</li>
 <li>U+02C5 MODIFIER LETTER DOWN ARROWHEAD: try adding latin-ext</li>
-<li>U+02C7 CARON: try adding one of: tifinagh, latin-ext, canadian-aboriginal, yi</li>
+<li>U+02C7 CARON: try adding one of: yi, tifinagh, latin-ext, canadian-aboriginal</li>
 <li>U+02C8 MODIFIER LETTER VERTICAL LINE: try adding latin-ext</li>
 <li>U+02C9 MODIFIER LETTER MACRON: try adding latin-ext</li>
 <li>U+02CA MODIFIER LETTER ACUTE ACCENT: try adding latin-ext</li>
@@ -999,9 +1152,9 @@ definitions.</p>
 <li>U+02D5 MODIFIER LETTER DOWN TACK: try adding latin-ext</li>
 <li>U+02D6 MODIFIER LETTER PLUS SIGN: try adding latin-ext</li>
 <li>U+02D7 MODIFIER LETTER MINUS SIGN: try adding one of: thai, latin-ext</li>
-<li>U+02D8 BREVE: try adding one of: canadian-aboriginal, yi</li>
-<li>U+02D9 DOT ABOVE: try adding one of: canadian-aboriginal, yi</li>
-<li>U+02DB OGONEK: try adding one of: canadian-aboriginal, yi</li>
+<li>U+02D8 BREVE: try adding one of: yi, canadian-aboriginal</li>
+<li>U+02D9 DOT ABOVE: try adding one of: yi, canadian-aboriginal</li>
+<li>U+02DB OGONEK: try adding one of: yi, canadian-aboriginal</li>
 <li>U+02DD DOUBLE ACUTE ACCENT: try adding latin-ext</li>
 <li>U+02DE MODIFIER LETTER RHOTIC HOOK: try adding latin-ext</li>
 <li>U+02DF MODIFIER LETTER CROSS ACCENT: try adding latin-ext</li>
@@ -1044,7 +1197,7 @@ definitions.</p>
 <li>U+030F COMBINING DOUBLE GRAVE ACCENT: not included in any glyphset definition</li>
 <li>U+0310 COMBINING CANDRABINDU: try adding one of: sunuwar, math</li>
 <li>U+0312 COMBINING TURNED COMMA ABOVE: try adding math</li>
-<li>U+0313 COMBINING COMMA ABOVE: try adding one of: todhri, old-permic</li>
+<li>U+0313 COMBINING COMMA ABOVE: try adding one of: old-permic, todhri</li>
 <li>U+0314 COMBINING REVERSED COMMA ABOVE: not included in any glyphset definition</li>
 <li>U+0315 COMBINING COMMA ABOVE RIGHT: try adding math</li>
 <li>U+0316 COMBINING GRAVE ACCENT BELOW: not included in any glyphset definition</li>
@@ -1068,11 +1221,11 @@ definitions.</p>
 <li>U+032A COMBINING BRIDGE BELOW: not included in any glyphset definition</li>
 <li>U+032B COMBINING INVERTED DOUBLE ARCH BELOW: not included in any glyphset definition</li>
 <li>U+032C COMBINING CARON BELOW: try adding math</li>
-<li>U+032D COMBINING CIRCUMFLEX ACCENT BELOW: try adding one of: syriac, sunuwar</li>
+<li>U+032D COMBINING CIRCUMFLEX ACCENT BELOW: try adding one of: sunuwar, syriac</li>
 <li>U+032E COMBINING BREVE BELOW: try adding syriac</li>
 <li>U+032F COMBINING INVERTED BREVE BELOW: try adding math</li>
 <li>U+0330 COMBINING TILDE BELOW: try adding one of: syriac, math, cherokee</li>
-<li>U+0331 COMBINING MACRON BELOW: try adding one of: gothic, cherokee, sunuwar, tifinagh, thai, syriac, caucasian-albanian</li>
+<li>U+0331 COMBINING MACRON BELOW: try adding one of: caucasian-albanian, syriac, gothic, thai, tifinagh, sunuwar, cherokee</li>
 <li>U+0332 COMBINING LOW LINE: try adding math</li>
 <li>U+0333 COMBINING DOUBLE LOW LINE: try adding math</li>
 <li>U+0334 COMBINING TILDE OVERLAY: not included in any glyphset definition</li>
@@ -1145,6 +1298,15 @@ definitions.</p>
 <li>U+1DCA COMBINING LATIN SMALL LETTER R BELOW: not included in any glyphset definition</li>
 <li>U+1DFE COMBINING LEFT ARROWHEAD ABOVE: not included in any glyphset definition</li>
 <li>U+1DFF COMBINING RIGHT ARROWHEAD AND DOWN ARROWHEAD BELOW: not included in any glyphset definition</li>
+<li>U+1E80 LATIN CAPITAL LETTER W WITH GRAVE: try adding latin-ext</li>
+<li>U+1E81 LATIN SMALL LETTER W WITH GRAVE: try adding latin-ext</li>
+<li>U+1E82 LATIN CAPITAL LETTER W WITH ACUTE: try adding latin-ext</li>
+<li>U+1E83 LATIN SMALL LETTER W WITH ACUTE: try adding latin-ext</li>
+<li>U+1E84 LATIN CAPITAL LETTER W WITH DIAERESIS: try adding latin-ext</li>
+<li>U+1E85 LATIN SMALL LETTER W WITH DIAERESIS: try adding latin-ext</li>
+<li>U+1E9E LATIN CAPITAL LETTER SHARP S: try adding latin-ext</li>
+<li>U+1EF2 LATIN CAPITAL LETTER Y WITH GRAVE: try adding one of: vietnamese, latin-ext</li>
+<li>U+1EF3 LATIN SMALL LETTER Y WITH GRAVE: try adding one of: vietnamese, latin-ext</li>
 <li>U+1F00 GREEK SMALL LETTER ALPHA WITH PSILI: try adding greek-ext</li>
 <li>U+1F01 GREEK SMALL LETTER ALPHA WITH DASIA: try adding greek-ext</li>
 <li>U+1F02 GREEK SMALL LETTER ALPHA WITH PSILI AND VARIA: try adding greek-ext</li>
@@ -1387,7 +1549,7 @@ definitions.</p>
 <li>U+2007 FIGURE SPACE: try adding symbols2</li>
 <li>U+2008 PUNCTUATION SPACE: try adding symbols2</li>
 <li>U+200A HAIR SPACE: try adding symbols2</li>
-<li>U+2011 NON-BREAKING HYPHEN: try adding one of: syloti-nagri, arabic, yi</li>
+<li>U+2011 NON-BREAKING HYPHEN: try adding one of: yi, arabic, syloti-nagri</li>
 <li>U+2012 FIGURE DASH: not included in any glyphset definition</li>
 <li>U+2015 HORIZONTAL BAR: try adding adlam</li>
 <li>U+2017 DOUBLE LOW LINE: try adding math</li>
@@ -1395,7 +1557,7 @@ definitions.</p>
 <li>U+201F DOUBLE HIGH-REVERSED-9 QUOTATION MARK: not included in any glyphset definition</li>
 <li>U+2020 DAGGER: try adding one of: latin-ext, adlam</li>
 <li>U+2021 DOUBLE DAGGER: try adding adlam</li>
-<li>U+202F NARROW NO-BREAK SPACE: try adding one of: mongolian, yi, phags-pa</li>
+<li>U+202F NARROW NO-BREAK SPACE: try adding one of: yi, phags-pa, mongolian</li>
 <li>U+2030 PER MILLE SIGN: try adding adlam</li>
 <li>U+2034 TRIPLE PRIME: try adding math</li>
 <li>U+203C DOUBLE EXCLAMATION MARK: try adding math</li>
@@ -1437,7 +1599,7 @@ definitions.</p>
 <li>U+25BA BLACK RIGHT-POINTING POINTER: try adding symbols</li>
 <li>U+25BC BLACK DOWN-POINTING TRIANGLE: try adding symbols</li>
 <li>U+25C4 BLACK LEFT-POINTING POINTER: try adding symbols</li>
-<li>U+25CA LOZENGE: try adding one of: symbols, math</li>
+<li>U+25CA LOZENGE: try adding one of: math, symbols</li>
 <li>U+25CB WHITE CIRCLE: try adding symbols</li>
 <li>U+25CF BLACK CIRCLE: try adding symbols</li>
 <li>U+25D8 INVERSE BULLET: try adding symbols</li>
@@ -1449,6 +1611,280 @@ definitions.</p>
 </ul>
 <p>Or you can add the above codepoints to one of the subsets supported by the font: <code>coptic</code>, <code>greek</code>, <code>latin</code>, <code>menu</code></p>
  [code: unreachable-subsetting]
+
+
+
+</div>
+</details>
+
+<details>
+    <summary>⚠️ <b>WARN</b> Shapes languages in all GF glyphsets. <a href="https://fontbakery.readthedocs.io/en/stable/fontbakery/checks/googlefonts.html#googlefonts-glyphsets-shape-languages">googlefonts/glyphsets/shape_languages</a></summary>
+    <div>
+
+
+> 
+> This check uses a heuristic to determine which GF glyphsets a font supports.
+> Then it checks the font for correct shaping behaviour for all languages in
+> those glyphsets.
+> 
+
+
+
+
+> Original proposal: https://github.com/googlefonts/fontbakery/issues/4147
+
+
+
+
+
+* ⚠️ **WARN** <p>GF_Phonetics_SinoExt glyphset:</p>
+<table>
+<thead>
+<tr>
+<th align="left">WARN messages</th>
+<th align="left">Languages</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="left">Auxiliary orthography codepoints:</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">The following auxiliary characters are missing from the font: Ǿ</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">The following auxiliary characters are missing from the font: ǿ</td>
+<td align="left">da_Latn (Danish)</td>
+</tr>
+<tr>
+<td align="left">Auxiliary orthography codepoints:</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">The following auxiliary characters are missing from the font: Ǧ</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">The following auxiliary characters are missing from the font: Ǥ</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">The following auxiliary characters are missing from the font: Ȟ</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">The following auxiliary characters are missing from the font: Ǩ</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">The following auxiliary characters are missing from the font: Ʒ</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">The following auxiliary characters are missing from the font: Ǯ</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">The following auxiliary characters are missing from the font: ǧ</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">The following auxiliary characters are missing from the font: ǥ</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">The following auxiliary characters are missing from the font: ȟ</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">The following auxiliary characters are missing from the font: ǩ</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">The following auxiliary characters are missing from the font: ʒ</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">The following auxiliary characters are missing from the font: ǯ</td>
+<td align="left">fi_Latn (Finnish)</td>
+</tr>
+<tr>
+<td align="left">Auxiliary orthography codepoints:</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">The following auxiliary characters are missing from the font: Ǔ</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">The following auxiliary characters are missing from the font: ǔ</td>
+<td align="left">fr_Latn (French)</td>
+</tr>
+<tr>
+<td align="left">Auxiliary orthography codepoints:</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">The following auxiliary characters are missing from the font: Ẽ</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">The following auxiliary characters are missing from the font: ẽ</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Shaper didn't attach uni0301 to uni0104 when shaping the text 'Ą́'</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Shaper didn't attach uni0303 to uni0104 when shaping the text 'Ą̃'</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Shaper didn't attach uni0301 to uni0118 when shaping the text 'Ę́'</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Shaper didn't attach uni0303 to uni0118 when shaping the text 'Ę̃'</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Shaper didn't attach uni0301 to uni0116 when shaping the text 'Ė́'</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Shaper didn't attach uni0303 to uni0116 when shaping the text 'Ė̃'</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Shaper didn't attach uni0301 to uni0130 when shaping the text 'İ́'</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Shaper didn't attach uni0301 to uni0130 when shaping the text 'İ́'</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Shaper didn't attach uni0300 to uni0130 when shaping the text 'İ̀'</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Shaper didn't attach uni0300 to uni0130 when shaping the text 'İ̀'</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Shaper didn't attach uni0303 to uni0130 when shaping the text 'İ̃'</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Shaper didn't attach uni0303 to uni0130 when shaping the text 'İ̃'</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Shaper didn't attach uni0301 to uni012E when shaping the text 'Į́'</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Shaper didn't attach uni0307 to uni012E when shaping the text 'Į̇́'</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Shaper didn't attach uni0303 to uni012E when shaping the text 'Į̃'</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Shaper didn't attach uni0307 to uni012E when shaping the text 'Į̇̃'</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Shaper didn't attach uni0301 to uni0172 when shaping the text 'Ų́'</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Shaper didn't attach uni0303 to uni0172 when shaping the text 'Ų̃'</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Shaper didn't attach uni0301 to uni016A when shaping the text 'Ū́'</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Shaper didn't attach uni0303 to uni016A when shaping the text 'Ū̃'</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Shaper didn't attach uni0301 to uni0105 when shaping the text 'ą́'</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Shaper didn't attach uni0303 to uni0105 when shaping the text 'ą̃'</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Shaper didn't attach uni0301 to uni0119 when shaping the text 'ę́'</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Shaper didn't attach uni0303 to uni0119 when shaping the text 'ę̃'</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Shaper didn't attach uni0301 to uni0117 when shaping the text 'ė́'</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Shaper didn't attach uni0303 to uni0117 when shaping the text 'ė̃'</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Shaper didn't attach uni0301 to uni012F when shaping the text 'į́'</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Shaper didn't attach uni0307 to uni012F when shaping the text 'į̇́'</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Shaper didn't attach uni0303 to uni012F when shaping the text 'į̃'</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Shaper didn't attach uni0307 to uni012F when shaping the text 'į̇̃'</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Shaper didn't attach uni0301 to uni0173 when shaping the text 'ų́'</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Shaper didn't attach uni0303 to uni0173 when shaping the text 'ų̃'</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Shaper didn't attach uni0301 to uni016B when shaping the text 'ū́'</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">Shaper didn't attach uni0303 to uni016B when shaping the text 'ū̃'</td>
+<td align="left">lt_Latn (Lithuanian)</td>
+</tr>
+<tr>
+<td align="left">Auxiliary orthography codepoints:</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">The following auxiliary characters are missing from the font: Ǎ</td>
+<td align="left"></td>
+</tr>
+<tr>
+<td align="left">The following auxiliary characters are missing from the font: ǎ</td>
+<td align="left">nb_Latn (Norwegian Bokmål)</td>
+</tr>
+</tbody>
+</table>
+ [code: warning-language-shaping]
 
 
 
@@ -1482,8 +1918,8 @@ definitions.</p>
 
 
 
-* ⚠️ **WARN** <p>The dot of soft dotted characters used in orthographies <em>must</em> disappear in the following strings: i̊ i̋ i̍ i̐ i̓ i᷆ i᷇ j̀ j́ j̃ j̄ j̈ j̑</p>
-<p>The dot of soft dotted characters <em>should</em> disappear in other cases, for example: ĩ ī i̅ ĭ i̇ ỉ ǐ i̎ ȉ ȋ i̒ i̔ i̽ i̾ i̿ i͂ i͆ i͊ i͋ i͌</p>
+* ⚠️ **WARN** <p>The dot of soft dotted characters used in orthographies <em>must</em> disappear in the following strings: i̊ i̋ i̍ i̐ i̓ i᷆ i᷇ j̀ j́ j̃ j̄ j̈ j̑ į̀ į́ į̂ į̃ į̄ į̌</p>
+<p>The dot of soft dotted characters <em>should</em> disappear in other cases, for example: i̅ i̇ ỉ ǐ i̎ ȉ ȋ i̒ i̔ i̽ i̾ i̿ i͂ i͆ i͊ i͋ i͌ i͐ i͑ i͒</p>
  [code: soft-dotted]
 
 
@@ -1519,6 +1955,12 @@ definitions.</p>
 * uni0044 (U+0044): L&lt;&lt;709.0,-4.0&gt;--&lt;231.0,0.0&gt;&gt; -&gt; L&lt;&lt;231.0,0.0&gt;--&lt;59.0,0.0&gt;&gt;
 
 * uni00D0 (U+00D0): L&lt;&lt;733.0,-4.0&gt;--&lt;231.0,0.0&gt;&gt; -&gt; L&lt;&lt;231.0,0.0&gt;--&lt;59.0,0.0&gt;&gt;
+
+* uni010E (U+010E): L&lt;&lt;709.0,-4.0&gt;--&lt;231.0,0.0&gt;&gt; -&gt; L&lt;&lt;231.0,0.0&gt;--&lt;59.0,0.0&gt;&gt;
+
+* uni0110 (U+0110): L&lt;&lt;733.0,-4.0&gt;--&lt;231.0,0.0&gt;&gt; -&gt; L&lt;&lt;231.0,0.0&gt;--&lt;59.0,0.0&gt;&gt;
+
+* uni0152 (U+0152): L&lt;&lt;739.0,1348.0&gt;--&lt;1012.0,1341.0&gt;&gt; -&gt; L&lt;&lt;1012.0,1341.0&gt;--&lt;1634.0,1341.0&gt;&gt;
 
 * uni0392 (U+0392): L&lt;&lt;743.0,-6.0&gt;--&lt;315.0,0.0&gt;&gt; -&gt; L&lt;&lt;315.0,0.0&gt;--&lt;59.0,0.0&gt;&gt;
 
@@ -1660,6 +2102,10 @@ definitions.</p>
 * uni00B6 (U+00B6): L&lt;&lt;453.0,-258.0&gt;--&lt;455.0,565.0&gt;&gt;
 
 * uni00D0 (U+00D0): L&lt;&lt;733.0,-4.0&gt;--&lt;231.0,0.0&gt;&gt;
+
+* uni010E (U+010E): L&lt;&lt;709.0,-4.0&gt;--&lt;231.0,0.0&gt;&gt;
+
+* uni0110 (U+0110): L&lt;&lt;733.0,-4.0&gt;--&lt;231.0,0.0&gt;&gt;
 
 * uni03AD (U+03AD): L&lt;&lt;773.0,929.0&gt;--&lt;772.0,733.0&gt;&gt;
 
@@ -1891,8 +2337,8 @@ definitions.</p>
 
 | 💥 ERROR | ☠ FATAL | 🔥 FAIL | ⚠️ WARN | ⏩ SKIP | ℹ️ INFO | ✅ PASS | 🔎 DEBUG | 
 | ---|---|---|---|---|---|---|---|
-| 6 | 0 | 3 | 20 | 58 | 8 | 142 | 0 | 
-| 3% | 0% | 1% | 8% | 24% | 3% | 60% | 0% | 
+| 6 | 0 | 3 | 21 | 60 | 8 | 139 | 0 | 
+| 3% | 0% | 1% | 9% | 25% | 3% | 59% | 0% | 
 
 
 

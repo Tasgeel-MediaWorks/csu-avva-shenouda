@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lmiddledot" format="2">
+  <advance width="704"/>
+  <unicode hex="0140"/>
+  <anchor x="260" y="1500" name="top"/>
+  <anchor x="599" y="1500" name="caronslovak"/>
+  <anchor x="280" y="-130" name="bottom"/>
+  <anchor x="704" y="1500" name="Anchor_17"/>
+  <anchor x="704" y="-380" name="Anchor_18"/>
+  <anchor x="704" y="1840" name="Anchor_19"/>
+  <anchor x="0" y="1840" name="Anchor_20"/>
+  <anchor x="280" y="0" name="ogonek"/>
+  <outline>
+    <component base="l"/>
+    <component base="dotaccentmod" xOffset="243" yOffset="-514"/>
+  </outline>
+</glyph>

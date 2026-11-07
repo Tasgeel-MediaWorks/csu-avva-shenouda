@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Germandbls" format="2">
+  <advance width="1461"/>
+  <unicode hex="1E9E"/>
+  <outline>
+    <contour>
+      <point x="856" y="-11" type="qcurve"/>
+      <point x="710" y="-11"/>
+      <point x="596" y="44" type="qcurve"/>
+      <point x="596" y="117" type="line"/>
+      <point x="724" y="79"/>
+      <point x="856" y="79" type="qcurve"/>
+      <point x="1144" y="79"/>
+      <point x="1144" y="366" type="qcurve"/>
+      <point x="1144" y="512"/>
+      <point x="949" y="654"/>
+      <point x="749" y="654" type="qcurve"/>
+      <point x="748" y="744" type="line"/>
+      <point x="891" y="744"/>
+      <point x="1043" y="880"/>
+      <point x="1043" y="1016" type="qcurve"/>
+      <point x="1043" y="1131"/>
+      <point x="883" y="1271"/>
+      <point x="748" y="1271" type="qcurve"/>
+      <point x="651" y="1271"/>
+      <point x="499" y="1176"/>
+      <point x="414" y="1000"/>
+      <point x="414" y="884" type="qcurve"/>
+      <point x="414" y="0" type="line"/>
+      <point x="49" y="0" type="line"/>
+      <point x="49" y="53" type="line"/>
+      <point x="221" y="80" type="line"/>
+      <point x="221" y="846" type="line"/>
+      <point x="221" y="1090"/>
+      <point x="501" y="1361"/>
+      <point x="750" y="1361" type="qcurve"/>
+      <point x="902" y="1361"/>
+      <point x="1130" y="1278"/>
+      <point x="1248" y="1126"/>
+      <point x="1248" y="1026" type="qcurve"/>
+      <point x="1248" y="908"/>
+      <point x="1103" y="742"/>
+      <point x="972" y="714" type="qcurve"/>
+      <point x="1149" y="696"/>
+      <point x="1351" y="508"/>
+      <point x="1351" y="369" type="qcurve"/>
+      <point x="1351" y="185"/>
+      <point x="1101" y="-11"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lslash" format="2">
+  <advance width="569"/>
+  <unicode hex="0142"/>
+  <anchor x="260" y="1500" name="top"/>
+  <anchor x="460" y="1500" name="caronslovak"/>
+  <anchor x="280" y="-130" name="bottom"/>
+  <anchor x="569" y="1500" name="Anchor_17"/>
+  <anchor x="569" y="-380" name="Anchor_18"/>
+  <anchor x="569" y="1840" name="Anchor_19"/>
+  <anchor x="0" y="1840" name="Anchor_20"/>
+  <anchor x="280" y="0" name="ogonek"/>
+  <outline>
+    <contour>
+      <point x="20" y="518" type="line"/>
+      <point x="201" y="621" type="line"/>
+      <point x="201" y="1352" type="line"/>
+      <point x="41" y="1376" type="line"/>
+      <point x="41" y="1421" type="line"/>
+      <point x="367" y="1421" type="line"/>
+      <point x="367" y="717" type="line"/>
+      <point x="559" y="829" type="line"/>
+      <point x="559" y="735" type="line"/>
+      <point x="367" y="623" type="line"/>
+      <point x="367" y="70" type="line"/>
+      <point x="528" y="45" type="line"/>
+      <point x="528" y="0" type="line"/>
+      <point x="41" y="0" type="line"/>
+      <point x="41" y="45" type="line"/>
+      <point x="201" y="70" type="line"/>
+      <point x="201" y="526" type="line"/>
+      <point x="20" y="422" type="line"/>
+    </contour>
+  </outline>
+</glyph>

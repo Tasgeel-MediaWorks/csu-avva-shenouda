@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Wcircumflex" format="2">
+  <advance width="1933"/>
+  <unicode hex="0174"/>
+  <anchor x="1003" y="1840" name="top"/>
+  <anchor x="1900" y="1500" name="caronslovak"/>
+  <anchor x="1000" y="-130" name="bottom"/>
+  <anchor x="1933" y="1840" name="Anchor_17"/>
+  <anchor x="1933" y="-380" name="Anchor_18"/>
+  <anchor x="1933" y="1840" name="Anchor_19"/>
+  <anchor x="0" y="1840" name="Anchor_20"/>
+  <anchor x="1400" y="0" name="ogonek"/>
+  <outline>
+    <component base="W"/>
+    <component base="circumflexmod" xOffset="660" yOffset="334"/>
+  </outline>
+</glyph>

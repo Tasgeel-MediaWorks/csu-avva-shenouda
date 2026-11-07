@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="eogonek" format="2">
+  <advance width="909"/>
+  <unicode hex="0119"/>
+  <anchor x="450" y="1100" name="top"/>
+  <anchor x="800" y="1100" name="caronslovak"/>
+  <anchor x="580" y="-540" name="bottom"/>
+  <anchor x="909" y="1500" name="Anchor_17"/>
+  <anchor x="909" y="-380" name="Anchor_18"/>
+  <anchor x="909" y="1840" name="Anchor_19"/>
+  <anchor x="0" y="1840" name="Anchor_20"/>
+  <anchor x="720" y="-400" name="ogonek"/>
+  <outline>
+    <component base="e"/>
+    <component base="ogonekmod" xOffset="294"/>
+  </outline>
+</glyph>

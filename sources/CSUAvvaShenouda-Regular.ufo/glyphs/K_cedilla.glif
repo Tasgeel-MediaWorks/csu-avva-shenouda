@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Kcedilla" format="2">
+  <advance width="1479"/>
+  <unicode hex="0136"/>
+  <outline>
+    <contour>
+      <point x="1353" y="1341" type="line"/>
+      <point x="1353" y="1288" type="line"/>
+      <point x="1198" y="1262" type="line"/>
+      <point x="740" y="814" type="line"/>
+      <point x="1313" y="80" type="line"/>
+      <point x="1458" y="53" type="line"/>
+      <point x="1458" y="0" type="line"/>
+      <point x="1130" y="0" type="line"/>
+      <point x="605" y="678" type="line"/>
+      <point x="424" y="533" type="line"/>
+      <point x="424" y="80" type="line"/>
+      <point x="616" y="53" type="line"/>
+      <point x="616" y="0" type="line"/>
+      <point x="59" y="0" type="line"/>
+      <point x="59" y="53" type="line"/>
+      <point x="231" y="80" type="line"/>
+      <point x="231" y="1262" type="line"/>
+      <point x="59" y="1288" type="line"/>
+      <point x="59" y="1341" type="line"/>
+      <point x="596" y="1341" type="line"/>
+      <point x="596" y="1288" type="line"/>
+      <point x="424" y="1262" type="line"/>
+      <point x="424" y="630" type="line"/>
+      <point x="1066" y="1262" type="line"/>
+      <point x="933" y="1288" type="line"/>
+      <point x="933" y="1341" type="line"/>
+    </contour>
+    <contour>
+      <point x="879" y="-204" type="qcurve"/>
+      <point x="879" y="-292"/>
+      <point x="779" y="-399"/>
+      <point x="655" y="-436" type="qcurve"/>
+      <point x="655" y="-373" type="line"/>
+      <point x="775" y="-337"/>
+      <point x="775" y="-284" type="qcurve"/>
+      <point x="775" y="-261"/>
+      <point x="741" y="-239"/>
+      <point x="699" y="-218"/>
+      <point x="665" y="-185"/>
+      <point x="665" y="-151" type="qcurve"/>
+      <point x="665" y="-113"/>
+      <point x="720" y="-69"/>
+      <point x="763" y="-69" type="qcurve"/>
+      <point x="814" y="-69"/>
+      <point x="879" y="-146"/>
+    </contour>
+  </outline>
+</glyph>

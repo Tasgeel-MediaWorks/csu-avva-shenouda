@@ -12,6 +12,8 @@
     <string>A_E_.glif</string>
     <key>Aacute</key>
     <string>A_acute.glif</string>
+    <key>Abreve</key>
+    <string>A_breve.glif</string>
     <key>Acircumflex</key>
     <string>A_circumflex.glif</string>
     <key>Adieresis</key>
@@ -92,6 +94,10 @@
     <string>A_lphavaria-grek.glif</string>
     <key>Alphavrachy-grek</key>
     <string>A_lphavrachy-grek.glif</string>
+    <key>Amacron</key>
+    <string>A_macron.glif</string>
+    <key>Aogonek</key>
+    <string>A_ogonek.glif</string>
     <key>Archaickoppa-grek</key>
     <string>A_rchaickoppa-grek.glif</string>
     <key>Aring</key>
@@ -104,8 +110,16 @@
     <string>B_eta-grek.glif</string>
     <key>C</key>
     <string>C_.glif</string>
+    <key>Cacute</key>
+    <string>C_acute.glif</string>
+    <key>Ccaron</key>
+    <string>C_caron.glif</string>
     <key>Ccedilla</key>
     <string>C_cedilla.glif</string>
+    <key>Ccircumflex</key>
+    <string>C_circumflex.glif</string>
+    <key>Cdotaccent</key>
+    <string>C_dotaccent.glif</string>
     <key>Chi-grek</key>
     <string>C_hi-grek.glif</string>
     <key>Cross</key>
@@ -126,6 +140,10 @@
     <string>D_alda-copt.ov2.glif</string>
     <key>Dalda-copt.ov3</key>
     <string>D_alda-copt.ov3.glif</string>
+    <key>Dcaron</key>
+    <string>D_caron.glif</string>
+    <key>Dcroat</key>
+    <string>D_croat.glif</string>
     <key>Dei-copt</key>
     <string>D_ei-copt.glif</string>
     <key>Dei-copt.ja</key>
@@ -148,10 +166,16 @@
     <string>E_.glif</string>
     <key>Eacute</key>
     <string>E_acute.glif</string>
+    <key>Ebreve</key>
+    <string>E_breve.glif</string>
+    <key>Ecaron</key>
+    <string>E_caron.glif</string>
     <key>Ecircumflex</key>
     <string>E_circumflex.glif</string>
     <key>Edieresis</key>
     <string>E_dieresis.glif</string>
+    <key>Edotaccent</key>
+    <string>E_dotaccent.glif</string>
     <key>Egrave</key>
     <string>E_grave.glif</string>
     <key>Eie-copt</key>
@@ -168,6 +192,12 @@
     <string>E_ie-copt.ov2.glif</string>
     <key>Eie-copt.ov3</key>
     <string>E_ie-copt.ov3.glif</string>
+    <key>Emacron</key>
+    <string>E_macron.glif</string>
+    <key>Eng</key>
+    <string>E_ng.glif</string>
+    <key>Eogonek</key>
+    <string>E_ogonek.glif</string>
     <key>Epsilon-grek</key>
     <string>E_psilon-grek.glif</string>
     <key>Epsilondasia-grek</key>
@@ -296,6 +326,16 @@
     <string>G_angia-copt.ov2.glif</string>
     <key>Gangia-copt.ov3</key>
     <string>G_angia-copt.ov3.glif</string>
+    <key>Gbreve</key>
+    <string>G_breve.glif</string>
+    <key>Gcedilla</key>
+    <string>G_cedilla.glif</string>
+    <key>Gcircumflex</key>
+    <string>G_circumflex.glif</string>
+    <key>Gdotaccent</key>
+    <string>G_dotaccent.glif</string>
+    <key>Germandbls</key>
+    <string>G_ermandbls.glif</string>
     <key>God_Name</key>
     <string>G_od_N_ame.glif</string>
     <key>H</key>
@@ -314,6 +354,10 @@
     <string>H_ate-copt.ov2.glif</string>
     <key>Hate-copt.ov3</key>
     <string>H_ate-copt.ov3.glif</string>
+    <key>Hbar</key>
+    <string>H_bar.glif</string>
+    <key>Hcircumflex</key>
+    <string>H_circumflex.glif</string>
     <key>Hori-copt</key>
     <string>H_ori-copt.glif</string>
     <key>Hori-copt.ja</key>
@@ -330,6 +374,8 @@
     <string>H_ori-copt.ov3.glif</string>
     <key>I</key>
     <string>I_.glif</string>
+    <key>IJ</key>
+    <string>I_J_.glif</string>
     <key>Iacute</key>
     <string>I_acute.glif</string>
     <key>Iauda-copt</key>
@@ -346,12 +392,20 @@
     <string>I_auda-copt.ov2.glif</string>
     <key>Iauda-copt.ov3</key>
     <string>I_auda-copt.ov3.glif</string>
+    <key>Ibreve</key>
+    <string>I_breve.glif</string>
     <key>Icircumflex</key>
     <string>I_circumflex.glif</string>
     <key>Idieresis</key>
     <string>I_dieresis.glif</string>
+    <key>Idotaccent</key>
+    <string>I_dotaccent.glif</string>
     <key>Igrave</key>
     <string>I_grave.glif</string>
+    <key>Imacron</key>
+    <string>I_macron.glif</string>
+    <key>Iogonek</key>
+    <string>I_ogonek.glif</string>
     <key>Iota-grek</key>
     <string>I_ota-grek.glif</string>
     <key>Iotadasia-grek</key>
@@ -382,8 +436,12 @@
     <string>I_otavaria-grek.glif</string>
     <key>Iotavrachy-grek</key>
     <string>I_otavrachy-grek.glif</string>
+    <key>Itilde</key>
+    <string>I_tilde.glif</string>
     <key>J</key>
     <string>J_.glif</string>
+    <key>Jcircumflex</key>
+    <string>J_circumflex.glif</string>
     <key>K</key>
     <string>K_.glif</string>
     <key>Kaisymbol-grek</key>
@@ -404,6 +462,8 @@
     <string>K_apa-copt.ov3.glif</string>
     <key>Kappa-grek</key>
     <string>K_appa-grek.glif</string>
+    <key>Kcedilla</key>
+    <string>K_cedilla.glif</string>
     <key>Khei-copt</key>
     <string>K_hei-copt.glif</string>
     <key>Khei-copt.ja</key>
@@ -450,6 +510,8 @@
     <string>K_si-copt.ov3.glif</string>
     <key>L</key>
     <string>L_.glif</string>
+    <key>Lacute</key>
+    <string>L_acute.glif</string>
     <key>Lamda-grek</key>
     <string>L_amda-grek.glif</string>
     <key>Laula-copt</key>
@@ -466,6 +528,14 @@
     <string>L_aula-copt.ov2.glif</string>
     <key>Laula-copt.ov3</key>
     <string>L_aula-copt.ov3.glif</string>
+    <key>Lcaron</key>
+    <string>L_caron.glif</string>
+    <key>Lcedilla</key>
+    <string>L_cedilla.glif</string>
+    <key>Lmiddledot</key>
+    <string>L_middledot.glif</string>
+    <key>Lslash</key>
+    <string>L_slash.glif</string>
     <key>Lunatesigmasymbol-grek</key>
     <string>L_unatesigmasymbol-grek.glif</string>
     <key>Lunatesigmasymboldotted-grek</key>
@@ -494,6 +564,12 @@
     <string>M_u-grek.glif</string>
     <key>N</key>
     <string>N_.glif</string>
+    <key>Nacute</key>
+    <string>N_acute.glif</string>
+    <key>Ncaron</key>
+    <string>N_caron.glif</string>
+    <key>Ncedilla</key>
+    <string>N_cedilla.glif</string>
     <key>Ni-copt</key>
     <string>N_i-copt.glif</string>
     <key>Ni-copt.ja</key>
@@ -528,14 +604,22 @@
     <string>O_-copt.ov2.glif</string>
     <key>O-copt.ov3</key>
     <string>O_-copt.ov3.glif</string>
+    <key>OE</key>
+    <string>O_E_.glif</string>
     <key>Oacute</key>
     <string>O_acute.glif</string>
+    <key>Obreve</key>
+    <string>O_breve.glif</string>
     <key>Ocircumflex</key>
     <string>O_circumflex.glif</string>
     <key>Odieresis</key>
     <string>O_dieresis.glif</string>
+    <key>Odoubleacute</key>
+    <string>O_doubleacute.glif</string>
     <key>Ograve</key>
     <string>O_grave.glif</string>
+    <key>Omacron</key>
+    <string>O_macron.glif</string>
     <key>Omega-grek</key>
     <string>O_mega-grek.glif</string>
     <key>Omegadasia-grek</key>
@@ -656,6 +740,12 @@
     <string>Q_.glif</string>
     <key>R</key>
     <string>R_.glif</string>
+    <key>Racute</key>
+    <string>R_acute.glif</string>
+    <key>Rcaron</key>
+    <string>R_caron.glif</string>
+    <key>Rcedilla</key>
+    <string>R_cedilla.glif</string>
     <key>Rho-grek</key>
     <string>R_ho-grek.glif</string>
     <key>Rhodasia-grek</key>
@@ -676,10 +766,20 @@
     <string>R_o-copt.ov3.glif</string>
     <key>S</key>
     <string>S_.glif</string>
+    <key>Sacute</key>
+    <string>S_acute.glif</string>
     <key>Sampi-grek</key>
     <string>S_ampi-grek.glif</string>
     <key>San-grek</key>
     <string>S_an-grek.glif</string>
+    <key>Scaron</key>
+    <string>S_caron.glif</string>
+    <key>Scedilla</key>
+    <string>S_cedilla.glif</string>
+    <key>Scircumflex</key>
+    <string>S_circumflex.glif</string>
+    <key>Scommaaccent</key>
+    <string>S_commaaccent.glif</string>
     <key>Shei-copt</key>
     <string>S_hei-copt.glif</string>
     <key>Shei-copt.ja</key>
@@ -760,6 +860,14 @@
     <string>T_au-copt.ov3.glif</string>
     <key>Tau-grek</key>
     <string>T_au-grek.glif</string>
+    <key>Tbar</key>
+    <string>T_bar.glif</string>
+    <key>Tcaron</key>
+    <string>T_caron.glif</string>
+    <key>Tcedilla</key>
+    <string>T_cedilla.glif</string>
+    <key>Tcommaaccent</key>
+    <string>T_commaaccent.glif</string>
     <key>Theta-grek</key>
     <string>T_heta-grek.glif</string>
     <key>Thetasymbol-grek</key>
@@ -798,12 +906,20 @@
     <string>U_a-copt.ov3.glif</string>
     <key>Uacute</key>
     <string>U_acute.glif</string>
+    <key>Ubreve</key>
+    <string>U_breve.glif</string>
     <key>Ucircumflex</key>
     <string>U_circumflex.glif</string>
     <key>Udieresis</key>
     <string>U_dieresis.glif</string>
+    <key>Udoubleacute</key>
+    <string>U_doubleacute.glif</string>
     <key>Ugrave</key>
     <string>U_grave.glif</string>
+    <key>Umacron</key>
+    <string>U_macron.glif</string>
+    <key>Uogonek</key>
+    <string>U_ogonek.glif</string>
     <key>Upsilon-grek</key>
     <string>U_psilon-grek.glif</string>
     <key>Upsilonacutehooksymbol-grek</key>
@@ -832,6 +948,10 @@
     <string>U_psilonvaria-grek.glif</string>
     <key>Upsilonvrachy-grek</key>
     <string>U_psilonvrachy-grek.glif</string>
+    <key>Uring</key>
+    <string>U_ring.glif</string>
+    <key>Utilde</key>
+    <string>U_tilde.glif</string>
     <key>V</key>
     <string>V_.glif</string>
     <key>Vida-copt</key>
@@ -850,6 +970,14 @@
     <string>V_ida-copt.ov3.glif</string>
     <key>W</key>
     <string>W_.glif</string>
+    <key>Wacute</key>
+    <string>W_acute.glif</string>
+    <key>Wcircumflex</key>
+    <string>W_circumflex.glif</string>
+    <key>Wdieresis</key>
+    <string>W_dieresis.glif</string>
+    <key>Wgrave</key>
+    <string>W_grave.glif</string>
     <key>X</key>
     <string>X_.glif</string>
     <key>Xi-grek</key>
@@ -858,10 +986,18 @@
     <string>Y_.glif</string>
     <key>Yacute</key>
     <string>Y_acute.glif</string>
+    <key>Ycircumflex</key>
+    <string>Y_circumflex.glif</string>
+    <key>Ydieresis</key>
+    <string>Y_dieresis.glif</string>
+    <key>Ygrave</key>
+    <string>Y_grave.glif</string>
     <key>Yot-grek</key>
     <string>Y_ot-grek.glif</string>
     <key>Z</key>
     <string>Z_.glif</string>
+    <key>Zacute</key>
+    <string>Z_acute.glif</string>
     <key>Zata-copt</key>
     <string>Z_ata-copt.glif</string>
     <key>Zata-copt.ja</key>
@@ -876,6 +1012,10 @@
     <string>Z_ata-copt.ov2.glif</string>
     <key>Zata-copt.ov3</key>
     <string>Z_ata-copt.ov3.glif</string>
+    <key>Zcaron</key>
+    <string>Z_caron.glif</string>
+    <key>Zdotaccent</key>
+    <string>Z_dotaccent.glif</string>
     <key>Zeta-grek</key>
     <string>Z_eta-grek.glif</string>
     <key>_826</key>
@@ -884,6 +1024,8 @@
     <string>a.glif</string>
     <key>aacute</key>
     <string>aacute.glif</string>
+    <key>abreve</key>
+    <string>abreve.glif</string>
     <key>acircumflex</key>
     <string>acircumflex.glif</string>
     <key>acomb</key>
@@ -992,8 +1134,12 @@
     <string>alphavrachy-grek.glif</string>
     <key>alphaypogegrammeni-grek</key>
     <string>alphaypogegrammeni-grek.glif</string>
+    <key>amacron</key>
+    <string>amacron.glif</string>
     <key>ampersand</key>
     <string>ampersand.glif</string>
+    <key>aogonek</key>
+    <string>aogonek.glif</string>
     <key>apostrophemod</key>
     <string>apostrophemod.glif</string>
     <key>archaickoppa-grek</key>
@@ -1066,6 +1212,8 @@
     <string>bullet.glif</string>
     <key>c</key>
     <string>c.glif</string>
+    <key>cacute</key>
+    <string>cacute.glif</string>
     <key>candrabinducomb</key>
     <string>candrabinducomb.glif</string>
     <key>caronbelowcomb</key>
@@ -1074,10 +1222,16 @@
     <string>caroncomb.glif</string>
     <key>caronmod</key>
     <string>caronmod.glif</string>
+    <key>ccaron</key>
+    <string>ccaron.glif</string>
     <key>ccedilla</key>
     <string>ccedilla.glif</string>
+    <key>ccircumflex</key>
+    <string>ccircumflex.glif</string>
     <key>ccomb</key>
     <string>ccomb.glif</string>
+    <key>cdotaccent</key>
+    <string>cdotaccent.glif</string>
     <key>cedilla</key>
     <string>cedilla.glif</string>
     <key>cedillacomb</key>
@@ -1146,8 +1300,12 @@
     <string>dasiaperispomenimod-grek.glif</string>
     <key>dasiavariamod-grek</key>
     <string>dasiavariamod-grek.glif</string>
+    <key>dcaron</key>
+    <string>dcaron.glif</string>
     <key>dcomb</key>
     <string>dcomb.glif</string>
+    <key>dcroat</key>
+    <string>dcroat.glif</string>
     <key>degree</key>
     <string>degree.glif</string>
     <key>dei-copt</key>
@@ -1244,12 +1402,18 @@
     <string>e.glif</string>
     <key>eacute</key>
     <string>eacute.glif</string>
+    <key>ebreve</key>
+    <string>ebreve.glif</string>
+    <key>ecaron</key>
+    <string>ecaron.glif</string>
     <key>ecircumflex</key>
     <string>ecircumflex.glif</string>
     <key>ecomb</key>
     <string>ecomb.glif</string>
     <key>edieresis</key>
     <string>edieresis.glif</string>
+    <key>edotaccent</key>
+    <string>edotaccent.glif</string>
     <key>egrave</key>
     <string>egrave.glif</string>
     <key>eie-copt</key>
@@ -1274,6 +1438,8 @@
     <string>eightsuperior.glif</string>
     <key>ellipsis</key>
     <string>ellipsis.glif</string>
+    <key>emacron</key>
+    <string>emacron.glif</string>
     <key>emdash</key>
     <string>emdash.glif</string>
     <key>emquad</key>
@@ -1286,10 +1452,14 @@
     <string>endhightonemod.glif</string>
     <key>endlowtonemod</key>
     <string>endlowtonemod.glif</string>
+    <key>eng</key>
+    <string>eng.glif</string>
     <key>enquad</key>
     <string>enquad.glif</string>
     <key>enspace</key>
     <string>enspace.glif</string>
+    <key>eogonek</key>
+    <string>eogonek.glif</string>
     <key>epsilon-grek</key>
     <string>epsilon-grek.glif</string>
     <key>epsilondasia-grek</key>
@@ -1474,6 +1644,14 @@
     <string>gangia-copt.ov2.glif</string>
     <key>gangia-copt.ov3</key>
     <string>gangia-copt.ov3.glif</string>
+    <key>gbreve</key>
+    <string>gbreve.glif</string>
+    <key>gcedilla</key>
+    <string>gcedilla.glif</string>
+    <key>gcircumflex</key>
+    <string>gcircumflex.glif</string>
+    <key>gdotaccent</key>
+    <string>gdotaccent.glif</string>
     <key>germandbls</key>
     <string>germandbls.glif</string>
     <key>glottalstopmod</key>
@@ -1540,6 +1718,10 @@
     <string>hate-copt.ov2.glif</string>
     <key>hate-copt.ov3</key>
     <string>hate-copt.ov3.glif</string>
+    <key>hbar</key>
+    <string>hbar.glif</string>
+    <key>hcircumflex</key>
+    <string>hcircumflex.glif</string>
     <key>hcomb</key>
     <string>hcomb.glif</string>
     <key>hightonebarmod</key>
@@ -1590,14 +1772,22 @@
     <string>iauda-copt.ov2.glif</string>
     <key>iauda-copt.ov3</key>
     <string>iauda-copt.ov3.glif</string>
+    <key>ibreve</key>
+    <string>ibreve.glif</string>
     <key>icircumflex</key>
     <string>icircumflex.glif</string>
     <key>icomb</key>
     <string>icomb.glif</string>
     <key>idieresis</key>
     <string>idieresis.glif</string>
+    <key>idotless</key>
+    <string>idotless.glif</string>
     <key>igrave</key>
     <string>igrave.glif</string>
+    <key>ij</key>
+    <string>ij.glif</string>
+    <key>imacron</key>
+    <string>imacron.glif</string>
     <key>inversebullet</key>
     <string>inversebullet.glif</string>
     <key>inversewhitecircle</key>
@@ -1610,6 +1800,8 @@
     <string>invertedbridgebelowcomb.glif</string>
     <key>inverteddoublearchbelowcomb</key>
     <string>inverteddoublearchbelowcomb.glif</string>
+    <key>iogonek</key>
+    <string>iogonek.glif</string>
     <key>iota-grek</key>
     <string>iota-grek.glif</string>
     <key>iotadasia-grek</key>
@@ -1650,8 +1842,14 @@
     <string>iotavaria-grek.glif</string>
     <key>iotavrachy-grek</key>
     <string>iotavrachy-grek.glif</string>
+    <key>itilde</key>
+    <string>itilde.glif</string>
     <key>j</key>
     <string>j.glif</string>
+    <key>jcircumflex</key>
+    <string>jcircumflex.glif</string>
+    <key>jdotless</key>
+    <string>jdotless.glif</string>
     <key>jsmallmod</key>
     <string>jsmallmod.glif</string>
     <key>k</key>
@@ -1676,6 +1874,8 @@
     <string>kappa-grek.glif</string>
     <key>kappasymbol-grek</key>
     <string>kappasymbol-grek.glif</string>
+    <key>kcedilla</key>
+    <string>kcedilla.glif</string>
     <key>khei-copt</key>
     <string>khei-copt.glif</string>
     <key>khei-copt.ja</key>
@@ -1708,6 +1908,8 @@
     <string>koppa-grek.glif</string>
     <key>koronismod-grek</key>
     <string>koronismod-grek.glif</string>
+    <key>kra</key>
+    <string>kra.glif</string>
     <key>ksi-copt</key>
     <string>ksi-copt.glif</string>
     <key>ksi-copt.ja</key>
@@ -1724,6 +1926,8 @@
     <string>ksi-copt.ov3.glif</string>
     <key>l</key>
     <string>l.glif</string>
+    <key>lacute</key>
+    <string>lacute.glif</string>
     <key>lamda-grek</key>
     <string>lamda-grek.glif</string>
     <key>laula-copt</key>
@@ -1740,6 +1944,10 @@
     <string>laula-copt.ov2.glif</string>
     <key>laula-copt.ov3</key>
     <string>laula-copt.ov3.glif</string>
+    <key>lcaron</key>
+    <string>lcaron.glif</string>
+    <key>lcedilla</key>
+    <string>lcedilla.glif</string>
     <key>leftangleabovecomb</key>
     <string>leftangleabovecomb.glif</string>
     <key>leftanglebelowcomb</key>
@@ -1762,8 +1970,12 @@
     <string>lefttackbelowcomb.glif</string>
     <key>less</key>
     <string>less.glif</string>
+    <key>lmiddledot</key>
+    <string>lmiddledot.glif</string>
     <key>logicalnot</key>
     <string>logicalnot.glif</string>
+    <key>longs</key>
+    <string>longs.glif</string>
     <key>lowacutemod</key>
     <string>lowacutemod.glif</string>
     <key>lowdownarrowheadmod</key>
@@ -1794,6 +2006,8 @@
     <string>lowverticallinemod.glif</string>
     <key>lozenge</key>
     <string>lozenge.glif</string>
+    <key>lslash</key>
+    <string>lslash.glif</string>
     <key>lsmallmod</key>
     <string>lsmallmod.glif</string>
     <key>lunateepsilonsymbol-grek</key>
@@ -1868,6 +2082,14 @@
     <string>multiply.glif</string>
     <key>n</key>
     <string>n.glif</string>
+    <key>nacute</key>
+    <string>nacute.glif</string>
+    <key>napostrophe</key>
+    <string>napostrophe.glif</string>
+    <key>ncaron</key>
+    <string>ncaron.glif</string>
+    <key>ncedilla</key>
+    <string>ncedilla.glif</string>
     <key>ni-copt</key>
     <string>ni-copt.glif</string>
     <key>ni-copt.ja</key>
@@ -1920,18 +2142,26 @@
     <string>oacute.glif</string>
     <key>objectreplacementcharacter</key>
     <string>objectreplacementcharacter.glif</string>
+    <key>obreve</key>
+    <string>obreve.glif</string>
     <key>ocircumflex</key>
     <string>ocircumflex.glif</string>
     <key>ocomb</key>
     <string>ocomb.glif</string>
     <key>odieresis</key>
     <string>odieresis.glif</string>
+    <key>odoubleacute</key>
+    <string>odoubleacute.glif</string>
+    <key>oe</key>
+    <string>oe.glif</string>
     <key>ogonekcomb</key>
     <string>ogonekcomb.glif</string>
     <key>ogonekmod</key>
     <string>ogonekmod.glif</string>
     <key>ograve</key>
     <string>ograve.glif</string>
+    <key>omacron</key>
+    <string>omacron.glif</string>
     <key>omega-grek</key>
     <string>omega-grek.glif</string>
     <key>omegadasia-grek</key>
@@ -2162,10 +2392,16 @@
     <string>quotesingle.glif</string>
     <key>r</key>
     <string>r.glif</string>
+    <key>racute</key>
+    <string>racute.glif</string>
     <key>raisedcolonmod</key>
     <string>raisedcolonmod.glif</string>
     <key>rbelowcomb</key>
     <string>rbelowcomb.glif</string>
+    <key>rcaron</key>
+    <string>rcaron.glif</string>
+    <key>rcedilla</key>
+    <string>rcedilla.glif</string>
     <key>rcomb</key>
     <string>rcomb.glif</string>
     <key>registered</key>
@@ -2236,10 +2472,20 @@
     <string>rsmallturnedmod.glif</string>
     <key>s</key>
     <string>s.glif</string>
+    <key>sacute</key>
+    <string>sacute.glif</string>
     <key>sampi-grek</key>
     <string>sampi-grek.glif</string>
     <key>san-grek</key>
     <string>san-grek.glif</string>
+    <key>scaron</key>
+    <string>scaron.glif</string>
+    <key>scedilla</key>
+    <string>scedilla.glif</string>
+    <key>scircumflex</key>
+    <string>scircumflex.glif</string>
+    <key>scommaaccent</key>
+    <string>scommaaccent.glif</string>
     <key>seagullbelowcomb</key>
     <string>seagullbelowcomb.glif</string>
     <key>second</key>
@@ -2378,8 +2624,16 @@
     <string>tau-copt.ov3.glif</string>
     <key>tau-grek</key>
     <string>tau-grek.glif</string>
+    <key>tbar</key>
+    <string>tbar.glif</string>
+    <key>tcaron</key>
+    <string>tcaron.glif</string>
+    <key>tcedilla</key>
+    <string>tcedilla.glif</string>
     <key>tcomb</key>
     <string>tcomb.glif</string>
+    <key>tcommaaccent</key>
+    <string>tcommaaccent.glif</string>
     <key>theta-grek</key>
     <string>theta-grek.glif</string>
     <key>thetasymbol-grek</key>
@@ -2456,20 +2710,28 @@
     <string>ua-copt.ov3.glif</string>
     <key>uacute</key>
     <string>uacute.glif</string>
+    <key>ubreve</key>
+    <string>ubreve.glif</string>
     <key>ucircumflex</key>
     <string>ucircumflex.glif</string>
     <key>ucomb</key>
     <string>ucomb.glif</string>
     <key>udieresis</key>
     <string>udieresis.glif</string>
+    <key>udoubleacute</key>
+    <string>udoubleacute.glif</string>
     <key>ugrave</key>
     <string>ugrave.glif</string>
+    <key>umacron</key>
+    <string>umacron.glif</string>
     <key>unaspiratedmod</key>
     <string>unaspiratedmod.glif</string>
     <key>underscore</key>
     <string>underscore.glif</string>
     <key>underscoredbl</key>
     <string>underscoredbl.glif</string>
+    <key>uogonek</key>
+    <string>uogonek.glif</string>
     <key>uparrowheadmod</key>
     <string>uparrowheadmod.glif</string>
     <key>upsilon-grek</key>
@@ -2518,6 +2780,10 @@
     <string>uptackmod.glif</string>
     <key>upwardsarrowbelowcomb</key>
     <string>upwardsarrowbelowcomb.glif</string>
+    <key>uring</key>
+    <string>uring.glif</string>
+    <key>utilde</key>
+    <string>utilde.glif</string>
     <key>v</key>
     <string>v.glif</string>
     <key>variamod-grek</key>
@@ -2552,6 +2818,14 @@
     <string>voicingmod.glif</string>
     <key>w</key>
     <string>w.glif</string>
+    <key>wacute</key>
+    <string>wacute.glif</string>
+    <key>wcircumflex</key>
+    <string>wcircumflex.glif</string>
+    <key>wdieresis</key>
+    <string>wdieresis.glif</string>
+    <key>wgrave</key>
+    <string>wgrave.glif</string>
     <key>whitebullet</key>
     <string>whitebullet.glif</string>
     <key>whitecircle</key>
@@ -2578,10 +2852,14 @@
     <string>y.glif</string>
     <key>yacute</key>
     <string>yacute.glif</string>
+    <key>ycircumflex</key>
+    <string>ycircumflex.glif</string>
     <key>ydieresis</key>
     <string>ydieresis.glif</string>
     <key>yen</key>
     <string>yen.glif</string>
+    <key>ygrave</key>
+    <string>ygrave.glif</string>
     <key>yot-grek</key>
     <string>yot-grek.glif</string>
     <key>ypogegrammenimod-grek</key>
@@ -2590,6 +2868,8 @@
     <string>ysmallmod.glif</string>
     <key>z</key>
     <string>z.glif</string>
+    <key>zacute</key>
+    <string>zacute.glif</string>
     <key>zata-copt</key>
     <string>zata-copt.glif</string>
     <key>zata-copt.ja</key>
@@ -2604,6 +2884,10 @@
     <string>zata-copt.ov2.glif</string>
     <key>zata-copt.ov3</key>
     <string>zata-copt.ov3.glif</string>
+    <key>zcaron</key>
+    <string>zcaron.glif</string>
+    <key>zdotaccent</key>
+    <string>zdotaccent.glif</string>
     <key>zero</key>
     <string>zero.glif</string>
     <key>zeroinferior</key>

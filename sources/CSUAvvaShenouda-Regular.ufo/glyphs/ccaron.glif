@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ccaron" format="2">
+  <advance width="909"/>
+  <unicode hex="010D"/>
+  <anchor x="520" y="1500" name="top"/>
+  <anchor x="925" y="1200" name="caronslovak"/>
+  <anchor x="530" y="-130" name="bottom"/>
+  <anchor x="909" y="1500" name="Anchor_17"/>
+  <anchor x="909" y="-380" name="Anchor_18"/>
+  <anchor x="909" y="1840" name="Anchor_19"/>
+  <anchor x="0" y="1840" name="Anchor_20"/>
+  <anchor x="640" y="0" name="ogonek"/>
+  <outline>
+    <component base="c"/>
+    <component base="caronmod" xOffset="176"/>
+  </outline>
+</glyph>

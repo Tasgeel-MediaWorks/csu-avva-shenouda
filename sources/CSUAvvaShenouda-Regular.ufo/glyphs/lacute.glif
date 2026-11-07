@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lacute" format="2">
+  <advance width="569"/>
+  <unicode hex="013A"/>
+  <anchor x="360" y="1840" name="top"/>
+  <anchor x="680" y="1540" name="caronslovak"/>
+  <anchor x="280" y="-130" name="bottom"/>
+  <anchor x="569" y="1840" name="Anchor_17"/>
+  <anchor x="569" y="-380" name="Anchor_18"/>
+  <anchor x="569" y="1840" name="Anchor_19"/>
+  <anchor x="0" y="1840" name="Anchor_20"/>
+  <anchor x="290" y="0" name="cedilla"/>
+  <anchor x="280" y="0" name="ogonek"/>
+  <outline>
+    <component base="l"/>
+    <component base="acute" xOffset="-5" yOffset="374"/>
+  </outline>
+</glyph>
