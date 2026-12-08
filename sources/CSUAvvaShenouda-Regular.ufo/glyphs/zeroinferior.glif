@@ -1,8 +1,33 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="zeroinferior" format="2">
-  <advance width="648"/>
+  <advance width="614"/>
   <unicode hex="2080"/>
   <outline>
-    <component base="zerosuperior" yOffset="-566"/>
+    <contour>
+      <point x="591" y="389" type="qcurve"/>
+      <point x="591" y="185"/>
+      <point x="445" y="-26"/>
+      <point x="303" y="-26" type="qcurve"/>
+      <point x="169" y="-26"/>
+      <point x="22" y="183"/>
+      <point x="22" y="389" type="qcurve"/>
+      <point x="22" y="590"/>
+      <point x="169" y="802"/>
+      <point x="307" y="802" type="qcurve"/>
+      <point x="440" y="802"/>
+      <point x="591" y="593"/>
+    </contour>
+    <contour>
+      <point x="448" y="387" type="qcurve"/>
+      <point x="448" y="733"/>
+      <point x="303" y="733" type="qcurve"/>
+      <point x="232" y="733"/>
+      <point x="164" y="573"/>
+      <point x="164" y="387" type="qcurve"/>
+      <point x="164" y="204"/>
+      <point x="232" y="38"/>
+      <point x="303" y="38" type="qcurve"/>
+      <point x="448" y="38"/>
+    </contour>
   </outline>
 </glyph>

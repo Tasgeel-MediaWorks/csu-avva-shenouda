@@ -25,4 +25,4 @@ The master design is kept in FontCreator. The UFO in `sources/` is exported from
 ## License & Attributions
 This Font Software is licensed under the SIL Open Font License, Version 1.1. See `OFL.txt`.
 
-This font includes characters from Steve Matteson’s Tinos typeface, used with permission.
+This font's Latin and Greek glyphs come from Steve Matteson’s Tinos typeface (https://github.com/googlefonts/tinos), which is licensed under the SIL Open Font License, Version 1.1. They are used with Steve Matteson’s permission.

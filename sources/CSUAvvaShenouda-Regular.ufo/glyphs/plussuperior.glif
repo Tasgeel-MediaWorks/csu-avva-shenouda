@@ -1,21 +1,21 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="plussuperior" format="2">
-  <advance width="693"/>
+  <advance width="614"/>
   <unicode hex="207A"/>
   <outline>
     <contour>
-      <point x="392" y="900" type="line"/>
-      <point x="392" y="651" type="line"/>
-      <point x="309" y="651" type="line"/>
-      <point x="309" y="900" type="line"/>
-      <point x="61" y="900" type="line"/>
-      <point x="61" y="983" type="line"/>
-      <point x="309" y="983" type="line"/>
-      <point x="309" y="1232" type="line"/>
-      <point x="392" y="1232" type="line"/>
-      <point x="392" y="983" type="line"/>
-      <point x="641" y="983" type="line"/>
-      <point x="641" y="900" type="line"/>
+      <point x="343" y="912" type="line"/>
+      <point x="343" y="670" type="line"/>
+      <point x="268" y="670" type="line"/>
+      <point x="268" y="912" type="line"/>
+      <point x="27" y="912" type="line"/>
+      <point x="27" y="986" type="line"/>
+      <point x="268" y="986" type="line"/>
+      <point x="268" y="1229" type="line"/>
+      <point x="343" y="1229" type="line"/>
+      <point x="343" y="986" type="line"/>
+      <point x="586" y="986" type="line"/>
+      <point x="586" y="912" type="line"/>
     </contour>
   </outline>
 </glyph>

@@ -200,6 +200,139 @@
       <string>yacute</string>
       <string>thorn</string>
       <string>ydieresis</string>
+      <string>Amacron</string>
+      <string>amacron</string>
+      <string>Abreve</string>
+      <string>abreve</string>
+      <string>Aogonek</string>
+      <string>aogonek</string>
+      <string>Cacute</string>
+      <string>cacute</string>
+      <string>Ccircumflex</string>
+      <string>ccircumflex</string>
+      <string>Cdotaccent</string>
+      <string>cdotaccent</string>
+      <string>Ccaron</string>
+      <string>ccaron</string>
+      <string>Dcaron</string>
+      <string>dcaron</string>
+      <string>Dcroat</string>
+      <string>dcroat</string>
+      <string>Emacron</string>
+      <string>emacron</string>
+      <string>Ebreve</string>
+      <string>ebreve</string>
+      <string>Edotaccent</string>
+      <string>edotaccent</string>
+      <string>Eogonek</string>
+      <string>eogonek</string>
+      <string>Ecaron</string>
+      <string>ecaron</string>
+      <string>Gcircumflex</string>
+      <string>gcircumflex</string>
+      <string>Gbreve</string>
+      <string>gbreve</string>
+      <string>Gdotaccent</string>
+      <string>gdotaccent</string>
+      <string>Gcedilla</string>
+      <string>gcedilla</string>
+      <string>Hcircumflex</string>
+      <string>hcircumflex</string>
+      <string>Hbar</string>
+      <string>hbar</string>
+      <string>Itilde</string>
+      <string>itilde</string>
+      <string>Imacron</string>
+      <string>imacron</string>
+      <string>Ibreve</string>
+      <string>ibreve</string>
+      <string>Iogonek</string>
+      <string>iogonek</string>
+      <string>Idotaccent</string>
+      <string>idotless</string>
+      <string>IJ</string>
+      <string>ij</string>
+      <string>Jcircumflex</string>
+      <string>jcircumflex</string>
+      <string>Kcedilla</string>
+      <string>kcedilla</string>
+      <string>kra</string>
+      <string>Lacute</string>
+      <string>lacute</string>
+      <string>Lcedilla</string>
+      <string>lcedilla</string>
+      <string>Lcaron</string>
+      <string>lcaron</string>
+      <string>Lmiddledot</string>
+      <string>lmiddledot</string>
+      <string>Lslash</string>
+      <string>lslash</string>
+      <string>Nacute</string>
+      <string>nacute</string>
+      <string>Ncedilla</string>
+      <string>ncedilla</string>
+      <string>Ncaron</string>
+      <string>ncaron</string>
+      <string>napostrophe</string>
+      <string>Eng</string>
+      <string>eng</string>
+      <string>Omacron</string>
+      <string>omacron</string>
+      <string>Obreve</string>
+      <string>obreve</string>
+      <string>Odoubleacute</string>
+      <string>odoubleacute</string>
+      <string>OE</string>
+      <string>oe</string>
+      <string>Racute</string>
+      <string>racute</string>
+      <string>Rcedilla</string>
+      <string>rcedilla</string>
+      <string>Rcaron</string>
+      <string>rcaron</string>
+      <string>Sacute</string>
+      <string>sacute</string>
+      <string>Scircumflex</string>
+      <string>scircumflex</string>
+      <string>Scedilla</string>
+      <string>scedilla</string>
+      <string>Scaron</string>
+      <string>scaron</string>
+      <string>Tcedilla</string>
+      <string>tcedilla</string>
+      <string>Tcaron</string>
+      <string>tcaron</string>
+      <string>Tbar</string>
+      <string>tbar</string>
+      <string>Utilde</string>
+      <string>utilde</string>
+      <string>Umacron</string>
+      <string>umacron</string>
+      <string>Ubreve</string>
+      <string>ubreve</string>
+      <string>Uring</string>
+      <string>uring</string>
+      <string>Udoubleacute</string>
+      <string>udoubleacute</string>
+      <string>Uogonek</string>
+      <string>uogonek</string>
+      <string>Wcircumflex</string>
+      <string>wcircumflex</string>
+      <string>Ycircumflex</string>
+      <string>ycircumflex</string>
+      <string>Ydieresis</string>
+      <string>Zacute</string>
+      <string>zacute</string>
+      <string>Zdotaccent</string>
+      <string>zdotaccent</string>
+      <string>Zcaron</string>
+      <string>zcaron</string>
+      <string>longs</string>
+      <string>Scommaaccent</string>
+      <string>scommaaccent</string>
+      <string>Tcommaaccent</string>
+      <string>tcommaaccent</string>
+      <string>jdotless</string>
       <string>hsmallmod</string>
       <string>hsmallhookmod</string>
       <string>jsmallmod</string>
@@ -396,6 +529,7 @@
       <string>lunatesigmasymbolsmallreversed-grek</string>
       <string>lunatesigmasymbolsmalldotted-grek</string>
       <string>lunatesigmasymbolsmallreverseddotted-grek</string>
+      <string>Yot-grek</string>
       <string>tonosmod-grek</string>
       <string>greekdialytikatonosmod</string>
       <string>Alphatonos-grek</string>
@@ -468,6 +602,7 @@
       <string>omicrontonos-grek</string>
       <string>upsilontonos-grek</string>
       <string>omegatonos-grek</string>
+      <string>Kaisymbol-grek</string>
       <string>betasymbol-grek</string>
       <string>thetasymbol-grek</string>
       <string>Upsilonhooksymbol-grek</string>
@@ -529,6 +664,15 @@
       <string>rbelowcomb</string>
       <string>leftarrowheadcomb</string>
       <string>rightarrowheaddownarrowheadbelowcomb</string>
+      <string>Wgrave</string>
+      <string>wgrave</string>
+      <string>Wacute</string>
+      <string>wacute</string>
+      <string>Wdieresis</string>
+      <string>wdieresis</string>
+      <string>Germandbls</string>
+      <string>Ygrave</string>
+      <string>ygrave</string>
       <string>alphapsili-grek</string>
       <string>alphadasia-grek</string>
       <string>alphapsilivaria-grek</string>
@@ -774,7 +918,7 @@
       <string>thinspace</string>
       <string>hairspace</string>
       <string>zerowidthspace</string>
-      <string>_826</string>
+      <string>hyphen</string>
       <string>nonbreakinghyphen</string>
       <string>figuredash</string>
       <string>endash</string>
@@ -829,6 +973,8 @@
       <string>equalinferior</string>
       <string>parenleftinferior</string>
       <string>parenrightinferior</string>
+      <string>euro</string>
+      <string>trademark</string>
       <string>minus</string>
       <string>blacksquare</string>
       <string>whitesquare</string>
@@ -846,13 +992,6 @@
       <string>inversebullet</string>
       <string>inversewhitecircle</string>
       <string>whitebullet</string>
-      <string>doubleobliquehyphen</string>
-      <string>fi</string>
-      <string>fl</string>
-      <string>macronlefthalfcomb</string>
-      <string>macronrighthalfcomb</string>
-      <string>conjoiningmacroncomb</string>
-      <string>objectreplacementcharacter</string>
       <string>Alfa-copt</string>
       <string>alfa-copt</string>
       <string>Vida-copt</string>
@@ -912,9 +1051,7 @@
       <string>symbolkhiro-copt</string>
       <string>symbolshimasima-copt</string>
       <string>fullstop-copt</string>
-      <string>Cross</string>
-      <string>Equal_Sides_Cross</string>
-      <string>God_Name</string>
+      <string>doubleobliquehyphen</string>
       <string>Shei-copt.ja</string>
       <string>shei-copt.ja</string>
       <string>Fei-copt.ja</string>
@@ -1311,152 +1448,15 @@
       <string>oou-copt.ov3</string>
       <string>Akhmimickhei-copt.ov3</string>
       <string>akhmimickhei-copt.ov3</string>
-      <string>euro</string>
-      <string>trademark</string>
-      <string>Yot-grek</string>
-      <string>Kaisymbol-grek</string>
-      <string>Amacron</string>
-      <string>amacron</string>
-      <string>Abreve</string>
-      <string>abreve</string>
-      <string>Aogonek</string>
-      <string>aogonek</string>
-      <string>Cacute</string>
-      <string>cacute</string>
-      <string>Ccircumflex</string>
-      <string>ccircumflex</string>
-      <string>Cdotaccent</string>
-      <string>cdotaccent</string>
-      <string>Ccaron</string>
-      <string>ccaron</string>
-      <string>Dcaron</string>
-      <string>dcaron</string>
-      <string>Dcroat</string>
-      <string>dcroat</string>
-      <string>Emacron</string>
-      <string>emacron</string>
-      <string>Ebreve</string>
-      <string>ebreve</string>
-      <string>Edotaccent</string>
-      <string>edotaccent</string>
-      <string>Eogonek</string>
-      <string>eogonek</string>
-      <string>Ecaron</string>
-      <string>ecaron</string>
-      <string>Gcircumflex</string>
-      <string>gcircumflex</string>
-      <string>Gbreve</string>
-      <string>gbreve</string>
-      <string>Gdotaccent</string>
-      <string>gdotaccent</string>
-      <string>Gcedilla</string>
-      <string>gcedilla</string>
-      <string>Hcircumflex</string>
-      <string>hcircumflex</string>
-      <string>Hbar</string>
-      <string>hbar</string>
-      <string>Itilde</string>
-      <string>itilde</string>
-      <string>Imacron</string>
-      <string>imacron</string>
-      <string>Ibreve</string>
-      <string>ibreve</string>
-      <string>Iogonek</string>
-      <string>iogonek</string>
-      <string>Idotaccent</string>
-      <string>idotless</string>
-      <string>IJ</string>
-      <string>ij</string>
-      <string>Jcircumflex</string>
-      <string>jcircumflex</string>
-      <string>Kcedilla</string>
-      <string>kcedilla</string>
-      <string>kra</string>
-      <string>Lacute</string>
-      <string>lacute</string>
-      <string>Lcedilla</string>
-      <string>lcedilla</string>
-      <string>Lcaron</string>
-      <string>lcaron</string>
-      <string>Lmiddledot</string>
-      <string>lmiddledot</string>
-      <string>Lslash</string>
-      <string>lslash</string>
-      <string>Nacute</string>
-      <string>nacute</string>
-      <string>Ncedilla</string>
-      <string>ncedilla</string>
-      <string>Ncaron</string>
-      <string>ncaron</string>
-      <string>napostrophe</string>
-      <string>Eng</string>
-      <string>eng</string>
-      <string>Omacron</string>
-      <string>omacron</string>
-      <string>Obreve</string>
-      <string>obreve</string>
-      <string>Odoubleacute</string>
-      <string>odoubleacute</string>
-      <string>OE</string>
-      <string>oe</string>
-      <string>Racute</string>
-      <string>racute</string>
-      <string>Rcedilla</string>
-      <string>rcedilla</string>
-      <string>Rcaron</string>
-      <string>rcaron</string>
-      <string>Sacute</string>
-      <string>sacute</string>
-      <string>Scircumflex</string>
-      <string>scircumflex</string>
-      <string>Scedilla</string>
-      <string>scedilla</string>
-      <string>Scaron</string>
-      <string>scaron</string>
-      <string>Tcedilla</string>
-      <string>tcedilla</string>
-      <string>Tcaron</string>
-      <string>tcaron</string>
-      <string>Tbar</string>
-      <string>tbar</string>
-      <string>Utilde</string>
-      <string>utilde</string>
-      <string>Umacron</string>
-      <string>umacron</string>
-      <string>Ubreve</string>
-      <string>ubreve</string>
-      <string>Uring</string>
-      <string>uring</string>
-      <string>Udoubleacute</string>
-      <string>udoubleacute</string>
-      <string>Uogonek</string>
-      <string>uogonek</string>
-      <string>Wcircumflex</string>
-      <string>wcircumflex</string>
-      <string>Ycircumflex</string>
-      <string>ycircumflex</string>
-      <string>Ydieresis</string>
-      <string>Zacute</string>
-      <string>zacute</string>
-      <string>Zdotaccent</string>
-      <string>zdotaccent</string>
-      <string>Zcaron</string>
-      <string>zcaron</string>
-      <string>longs</string>
-      <string>Scommaaccent</string>
-      <string>scommaaccent</string>
-      <string>Tcommaaccent</string>
-      <string>tcommaaccent</string>
-      <string>jdotless</string>
-      <string>Wgrave</string>
-      <string>wgrave</string>
-      <string>Wacute</string>
-      <string>wacute</string>
-      <string>Wdieresis</string>
-      <string>wdieresis</string>
-      <string>Germandbls</string>
-      <string>Ygrave</string>
-      <string>ygrave</string>
+      <string>fi</string>
+      <string>fl</string>
+      <string>macronlefthalfcomb</string>
+      <string>macronrighthalfcomb</string>
+      <string>conjoiningmacroncomb</string>
+      <string>objectreplacementcharacter</string>
+      <string>Cross</string>
+      <string>Equal_Sides_Cross</string>
+      <string>God_Name</string>
     </array>
     <key>public.openTypeMeta</key>
     <dict>

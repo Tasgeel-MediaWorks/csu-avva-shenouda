@@ -1,1 +1,6 @@
+# This is the official list of project authors for copyright purposes.
+# Names should be added to this file as:
+# Name or Organization <email address>
+
 Mina S Girgis <admin@tasgeelmedia.com>
+The Tinos Project Authors (https://github.com/googlefonts/tinos): Latin and Greek glyphs, designed by Steve Matteson

@@ -1,8 +1,44 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <glyph name="sixinferior" format="2">
-  <advance width="648"/>
+  <advance width="614"/>
   <unicode hex="2086"/>
   <outline>
-    <component base="sixsuperior" yOffset="-535"/>
+    <contour>
+      <point x="531" y="625" type="line"/>
+      <point x="484" y="625" type="line"/>
+      <point x="463" y="712" type="line"/>
+      <point x="414" y="732"/>
+      <point x="336" y="732" type="qcurve"/>
+      <point x="264" y="732"/>
+      <point x="171" y="585"/>
+      <point x="164" y="436" type="qcurve"/>
+      <point x="256" y="476"/>
+      <point x="348" y="476" type="qcurve"/>
+      <point x="462" y="476"/>
+      <point x="588" y="352"/>
+      <point x="588" y="239" type="qcurve"/>
+      <point x="588" y="115"/>
+      <point x="442" y="-28"/>
+      <point x="314" y="-28" type="qcurve"/>
+      <point x="177" y="-28"/>
+      <point x="24" y="177"/>
+      <point x="24" y="383" type="qcurve"/>
+      <point x="24" y="574"/>
+      <point x="192" y="800"/>
+      <point x="336" y="800" type="qcurve"/>
+      <point x="439" y="800"/>
+      <point x="531" y="776" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="162" y="374" type="qcurve"/>
+      <point x="164" y="40"/>
+      <point x="312" y="40" type="qcurve"/>
+      <point x="449" y="40"/>
+      <point x="449" y="227" type="qcurve"/>
+      <point x="449" y="319"/>
+      <point x="389" y="399"/>
+      <point x="331" y="399" type="qcurve"/>
+      <point x="247" y="399"/>
+    </contour>
   </outline>
 </glyph>

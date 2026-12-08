@@ -1018,8 +1018,6 @@
     <string>Z_dotaccent.glif</string>
     <key>Zeta-grek</key>
     <string>Z_eta-grek.glif</string>
-    <key>_826</key>
-    <string>_826.glif</string>
     <key>a</key>
     <string>a.glif</string>
     <key>aacute</key>
@@ -1752,6 +1750,8 @@
     <string>hsmallhookmod.glif</string>
     <key>hsmallmod</key>
     <string>hsmallmod.glif</string>
+    <key>hyphen</key>
+    <string>hyphen.glif</string>
     <key>hyphenminus</key>
     <string>hyphenminus.glif</string>
     <key>i</key>

@@ -53,6 +53,8 @@ setinfo("openTypeOS2VendorID", "TSGL")
 setinfo("openTypeNameLicense", "This Font Software is licensed under the SIL Open Font License, Version 1.1.")
 setinfo("openTypeNameLicenseURL", "https://openfontlicense.org")
 setinfo("trademark", None)
+setinfo("versionMajor", 1)             # font version 1.231 (FontCreator exports 1.15139)
+setinfo("versionMinor", 231)
 setinfo("openTypeNameVersion", None)   # the build writes "Version x.yyy"
 setinfo("openTypeNameUniqueID", None)
 

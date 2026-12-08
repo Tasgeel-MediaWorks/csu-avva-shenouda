@@ -1,4 +1,5 @@
 Copyright 2026 The CSU Avva Shenouda Project Authors (https://github.com/Tasgeel-MediaWorks/csu-avva-shenouda)
+Copyright 2026 The Tinos Project Authors (https://github.com/googlefonts/tinos)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
