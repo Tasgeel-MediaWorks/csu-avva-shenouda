@@ -738,11 +738,6 @@
       <key>public.kern2._upsilontonos</key>
       <integer>-37</integer>
     </dict>
-    <key>public.kern1._one</key>
-    <dict>
-      <key>public.kern2._one</key>
-      <integer>-76</integer>
-    </dict>
     <key>public.kern1._quoteleft</key>
     <dict>
       <key>public.kern2._quoteleft</key>

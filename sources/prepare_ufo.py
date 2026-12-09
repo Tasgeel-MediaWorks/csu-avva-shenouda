@@ -76,6 +76,21 @@ font.lib["com.github.googlei18n.ufo2ft.useProductionNames"] = True
 font.lib["com.github.googlei18n.ufo2ft.featureWriters"] = []   # features.fea is complete
 font.lib["public.openTypeMeta"] = {"dlng": ["Copt"], "slng": ["Copt", "Grek", "Latn"]}
 
+# Digits all share one width (tabular), so they must not kern against each other
+DIGITS = {"zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine"}
+def _members(n):
+    return set(font.groups.get(n, [n]))
+for (l, r) in list(font.kerning.keys()):
+    if _members(l) & DIGITS and _members(r) & DIGITS:
+        changes.append(f"removed digit kerning {l} {r} {font.kerning[(l, r)]}")
+        del font.kerning[(l, r)]
+import re as _re
+_fea = font.features.text
+_new = _re.sub(r"^[ \t]*pos (?:zero|one|two|three|four|five|six|seven|eight|nine) (?:zero|one|two|three|four|five|six|seven|eight|nine) -?\d+;[ \t]*\n", "", _fea, flags=_re.M)
+if _new != _fea:
+    changes.append("removed digit kerning from features.fea")
+    font.features.text = _new
+
 # Encoding clean-up: no Private Use Area codes, no soft hyphen
 for g in font:
     keep = [c for c in g.unicodes if not (0xE000 <= c <= 0xF8FF) and c != 0x00AD]

@@ -200,7 +200,6 @@ lookup PairAdjustment1 { # GPOS lookup type PairAdjustment
     pos space Tau-grek -37;
     pos space Upsilon-grek -76;
     pos space Upsilondialytika-grek -76;
-    pos one one -76;
     pos A space -113;
     pos A T -227;
     pos A V -264;
